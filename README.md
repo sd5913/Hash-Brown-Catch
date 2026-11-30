@@ -2,7 +2,7 @@
 
 A pixel-art breakfast arcade: catch golden hash browns, dodge burnt bites and bombs, and customize your potato.
 
-**[▶ Play the Web Version](https://sd5913.github.io/Hash-Brown-Catch/game/)** · [English](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=en) · [Simplified Chinese](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=zh) · [Traditional Chinese](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=zh-HK) · [Italian](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=it)
+**[🌍 Play the Web Version](https://sd5913.github.io/Hash-Brown-Catch/game/)** · [English](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=en) · [Simplified Chinese](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=zh) · [Traditional Chinese](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=zh-HK) · [Italian](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=it)
 
 **[🎮 Play the App Edition Online](https://sd5913.github.io/Hash-Brown-Catch/app/)** · **[↓ Download the App Edition (ZIP)](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip)**
 
