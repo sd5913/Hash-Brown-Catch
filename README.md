@@ -4,7 +4,7 @@ A pixel-art breakfast arcade: catch golden hash browns, dodge burnt bites and bo
 
 **[🌍 Play the Web Version](https://sd5913.github.io/Hash-Brown-Catch/game/)** · [English](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=en) · [Simplified Chinese](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=zh) · [Traditional Chinese](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=zh-HK) · [Italian](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=it)
 
-**[🎮 Play the App Edition Online](https://sd5913.github.io/Hash-Brown-Catch/app/)** · **[↓ Download the App Edition (ZIP)](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip)**
+**[🎮 Play the App Edition Online](https://sd5913.github.io/Hash-Brown-Catch/app/)** · **[↓ Download the App Edition Files (ZIP)](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip)**
 
 **[PROJECT RECORD](docs/project-record.md)** · [Team board](https://github.com/orgs/sd5913/projects/6)
 
@@ -13,6 +13,8 @@ A pixel-art breakfast arcade: catch golden hash browns, dodge burnt bites and bo
 **Arcade App Edition.** Following player feedback on 26 November, We built and published a standalone installable edition that launches from its own icon and requests fullscreen at the start of a round on supported devices. It adds a dedicated lobby, mode selection, separate local saves and four unlockable skins. [App guide](app/README.md) · [Development timeline](docs/project-record.md#development-timeline)
 
 **Music and mode previews.** Both editions now play *Hash Brown Jamboree*, generated with Suno. Music starts after a player interaction and has its own toggle. The App Edition's mode cards use four static pixel-art covers to illustrate Career progression, Solo Classic, Versus and Co-op.
+
+**Install the PWA** from the browser using the [installation guide](app/README.md#install-from-your-browser). The ZIP contains the standalone web app files for local play. APK, AAB and App Store builds are not currently published.
 
 ## The game
 
