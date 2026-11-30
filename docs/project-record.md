@@ -1,5 +1,5 @@
 # Project record
-Updated: 2026-11-19 · [Play online](https://sd5913.github.io/Hash-Brown-Catch/game/) · [Team board](https://github.com/orgs/sd5913/projects/6)
+Updated: 2026-11-30 · [Play the web version](https://sd5913.github.io/Hash-Brown-Catch/game/) · [Play the App Edition](https://sd5913.github.io/Hash-Brown-Catch/app/) · [Team board](https://github.com/orgs/sd5913/projects/6)
 
 This page brings together the team's development history, responsibilities, design decisions, feedback and next steps. Dates refer to actual discussions where available; review targets and source-import dates are separate.
 
@@ -15,6 +15,8 @@ English, Simplified Chinese, Traditional Chinese and Italian are available durin
 
 The shop renderer applies a manual scene immediately and remembers that choice across reloads. Selecting or advancing to another Career stage restores the stage setting. Automated checks cover the source logic; a visual browser retest of purchase, equip and reload remains to be recorded.
 
+On 2026-11-30, Yueru (Crystal) Chen completed and published the standalone Arcade App Edition in response to the 26 November mobile play feedback. Players can launch it from an installed icon, enter a dedicated lobby, choose one of four modes, and start a round. The app requests fullscreen at the start of a round on supported devices and otherwise fills the available viewport. It has its own local saves and adds four unlockable skins: Matcha Crunch, Berry Swirl, Cocoa Drizzle and Ube Frost. [Play the App Edition](https://sd5913.github.io/Hash-Brown-Catch/app/) · [Download the App Edition (ZIP)](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip)
+
 ### Release and iteration labels
 
 | Display date | Iteration label | Scope |
@@ -24,6 +26,7 @@ The shop renderer applies a manual scene immediately and remembers that choice a
 | 2026-11-17 | Career integration | Restaurant progression, upgrades and customization refinements |
 | 2026-11-19 | Initial bilingual release | Brought six Career kitchens, equipment upgrades, same-screen VS and co-op, and local rankings into the English and Simplified Chinese build. |
 | 2026-11-19 | Four-language release | Added Traditional Chinese and Italian alongside English and Simplified Chinese. Players can switch languages mid-round and read menus, score updates and the player guide in their chosen language. |
+| 2026-11-30 | Standalone Arcade App Edition | Installable PWA, fullscreen gameplay where supported, dedicated lobby and mode selection, separate local saves and four new skins. |
 
 These intermediate display dates were supplied by the team for its iteration presentation. They are not backdated commits or independent evidence that every listed feature was implemented on that date. Existing discussion dates below and archived source branches remain intact.
 
@@ -100,9 +103,23 @@ The team identified a tradeoff: larger collectors make both rewards and hazards 
 
 GitHub Pages was enabled and the live game was started successfully. A direct Play link was added to the repository homepage. Development and feedback notes were consolidated into this page for easier assessment. Publication itself was not a skin fix. See the later team report and the 19 November source update.
 
+### 2026-11-26 — Mobile play feedback
+
+A player suggested making the game launch directly from a phone's home screen and play fullscreen, with a flow that feels like a dedicated game app. The suggestion informed the separate lobby, mode selection and fullscreen round layout.
+
+### 2026-11-30 — Arcade App Edition published
+
+Crystal completed the response to the 26 November feedback and published the standalone App Edition. Its lobby links to the shop, avatar editor, local leaderboard and settings, including four language options. The original web release remains available at its existing address. [Play the App Edition](https://sd5913.github.io/Hash-Brown-Catch/app/)
+
+### Week of 2026-11-30 — Team work
+
+- **Yueru (Crystal) Chen** — Generate in-game background music (BGM) with Suno, help develop new skins and levels, and implement a toggle to turn off visual special effects.
+- **Qianran (Renna) Ma** — Write the BGM descriptions, organize player playtest feedback, and document game issues.
+- **Jiarui (Sherry) Li** — Develop new skins and levels.
+
 ## Feedback and open issues
 
-Compiled on 2026-11-16 from supplied conversation screenshots. These are retrospective informal records, not controlled usability sessions. Private screenshots, names and chat handles of external contacts are omitted. Participant totals are not inferred from message counts; the same external contact may appear on multiple dates. Devices, browsers and exact build identifiers were not supplied.
+The initial entries were compiled on 2026-11-16 from supplied conversation screenshots. Later entries reflect additional feedback reported by the team. These are retrospective informal records, not controlled usability sessions. Private screenshots, names and chat handles of external contacts are omitted. Participant totals are not inferred from message counts; the same external contact may appear on multiple dates. Devices, browsers and exact build identifiers were not supplied.
 
 | Date | Source | Recorded observation or suggestion | Response / status |
 | --- | --- | --- | --- |
@@ -114,7 +131,7 @@ Compiled on 2026-11-16 from supplied conversation screenshots. These are retrosp
 | 2026-11-16 | Crystal, internal team play | Tried the two-player prototype and described separate controls on one computer. | Record as local same-screen multiplayer. |
 | 2026-11-16 | Crystal and Renna, internal team play | Purchased skin did not appear to apply; Renna reported the same outcome after trying it. | Original defect report; see the later team-entered retest and current release notes. |
 | 2026-11-17 | Sherry, internal team work | Fixed the skin purchase/equip failure; external players invited to playtest. | Team-reported fix and successful retest. Device, browser and tested cosmetic were not recorded; this is not an independent verification. |
-
+| 2026-11-26 | Player feedback relayed by the team | Suggested launching the game directly from a phone's home screen and playing fullscreen for a dedicated game app experience. | Crystal completed and published the standalone App Edition on 2026-11-30. The game requests fullscreen at the start of a round where supported. [Play the App Edition](https://sd5913.github.io/Hash-Brown-Catch/app/) |
 
 ### Follow-up: purchased skin not visibly applied
 
