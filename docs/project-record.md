@@ -111,11 +111,11 @@ A player suggested making the game launch directly from a phone's home screen an
 
 Crystal completed the response to the 26 November feedback and published the standalone App Edition. Its lobby links to the shop, avatar editor, local leaderboard and settings, including four language options. The original web release remains available at its existing address. [Play the App Edition](https://sd5913.github.io/Hash-Brown-Catch/app/)
 
-### Week of 2026-11-30 — Team work
+### 2026-11-30 — Teamwork and Background music
 
-- **Yueru (Crystal) Chen** — Generate in-game background music (BGM) with Suno, help develop new skins and levels, and implement a toggle to turn off visual special effects.
-- **Qianran (Renna) Ma** — Write the BGM descriptions, organize player playtest feedback, and document game issues.
-- **Jiarui (Sherry) Li** — Develop new skins and levels.
+- Yueru (Crystal) Chen — Generate in-game background music (BGM) with Suno, help develop new skins and levels, and implement a toggle to turn off visual special effects.
+- Qianran (Renna) Ma — Write the BGM descriptions, organize player playtest feedback, and document game issues.
+- Jiarui (Sherry) Li — Develop new skins and levels.
 
 ## Feedback and open issues
 
