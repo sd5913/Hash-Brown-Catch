@@ -19,7 +19,7 @@
   let baskets=[{id:1,x:480,y:485,w:96,toolId:'spatula',isBot:false,vx:0,catches:[],shake:0,flash:0}];
   let items=[], particles=[], splats=[], ghosts=[], labels=[], relayArc=null;
   let spawnTimer=.55, comboTime=0, pointer=null, dragging=false, lastHUD='', bumpCooldown=0, spawnSeq=0;
-  let W=960, H=600, keyboard=new Set(), sprites={};
+  let W=960, H=600, compactPlayfield=false, keyboard=new Set(), sprites={};
   let profile=E.load(), avatars=A.loadAvatars(), roundId='', dogPlan=null, dogSpawned=false;
   let overlayPaused=false, changeScene=null, lastCountdownKey='', currentRoundSavedId='';
   let dialogCloseStamp=0, manualSceneOverride=read('crunch-manual-scene')==='true', celebratedPromotion=false, confirmCareerReset=false;
@@ -382,7 +382,8 @@
 
   function setupBaskets(){
     const by=H-100;
-    const mScale=H>700?1.18:1;
+    const compactScale=compactPlayfield?1.26:1;
+    const mScale=(H>700?1.18:1)*compactScale;
     if(playMode==='career'){
       career=A.loadCareer();
       careerSpec=A.careerRuntimeSpec(career);
@@ -418,7 +419,7 @@
       }
       return;
     }
-    const bw=isTwoPlayer()?(H>700?170:144):(H>700?200:162);
+    const bw=Math.round((isTwoPlayer()?(H>700?170:144):(H>700?200:162))*compactScale);
     if(isTwoPlayer()){
       baskets=[
         {id:1,x:W*0.31,y:by,w:bw,toolId:'basket',isBot:false,vx:0,catches:[],shake:0,flash:0},
@@ -1549,14 +1550,17 @@
     for(let i=0;i<n;i++)particles.push({x,y,vx:(Math.random()-.5)*165,vy:-40-Math.random()*145,life:.35+Math.random()*.4,size:3+Math.random()*3,color:colors[i%colors.length]});
   }
 
+  function itemScale(){return (H>700?1.55:1)*(compactPlayfield?1.36:1);}
+
   function spawn(difficulty){
     let type=(state.feverRemaining>0?null:R.bonusType(state,dogPlan,dogSpawned))||R.chooseType(cfg,Math.random,state);
     if(type==='dog')dogSpawned=true;
-    const mobileScale=H>700?1.55:1;
+    const mobileScale=itemScale();
     const w=(type==='dog'?65:type==='bomb'?48:46)*mobileScale;
     const h=(type==='dog'?70:type==='bomb'?56:64)*mobileScale;
-    let x=45+Math.random()*(W-90);
-    if(items.length&&Math.abs(items[items.length-1].x-x)<60)x=Math.max(40,Math.min(W-40,x+120));
+    const edge=Math.max(45,w/2+4);
+    let x=edge+Math.random()*(W-2*edge);
+    if(items.length&&Math.abs(items[items.length-1].x-x)<60)x=Math.min(W-edge,x+120);
     const faceSlot=isTwoPlayer()?(spawnSeq++%2===0?1:2):1;
     items.push({x,y:-h,w,h,type,faceSlot,magnetized:false,variant:dogPlan.variant,speed:difficulty.speed*56*(H/600)*(.88+Math.random()*.24),spin:(Math.random()-.5)*.26,phase:Math.random()*Math.PI*2});
   }
@@ -1695,6 +1699,7 @@
       p.setup=()=>{
         const host=$('canvas-host'),rect=host.getBoundingClientRect();
         W=960;H=canvasHeight(rect);
+        compactPlayfield=rect.width>0&&rect.width<=600&&rect.height>rect.width;
         setupBaskets();
         const c=p.createCanvas(W,H);c.parent(host);p.pixelDensity(1);p.noSmooth();p.frameRate(60);
         applySceneNow();
@@ -1729,11 +1734,28 @@
         c.elt.addEventListener('lostpointercapture',release);
 
         const resize=new ResizeObserver(()=>{
-          const r=host.getBoundingClientRect(),height=canvasHeight(r);
-          if(height!==H){
-            const oldH=H;H=height;p.resizeCanvas(W,H);
-            setupBaskets();
-            for(const i of items){i.y*=H/oldH;i.speed*=H/oldH;}
+          const r=host.getBoundingClientRect();
+          if(!r.width||!r.height)return;
+          const height=canvasHeight(r);
+          const compact=r.width<=600&&r.height>r.width;
+          if(height===H&&compact===compactPlayfield)return;
+          const oldH=H,oldScale=itemScale(),oldBaskets=baskets;
+          H=height;
+          compactPlayfield=compact;
+          if(oldH!==H)p.resizeCanvas(W,H);
+          setupBaskets();
+          for(const basket of baskets){
+            const previous=oldBaskets.find(old=>old.id===basket.id);
+            if(!previous)continue;
+            basket.x=Math.max(basket.w/2+12,Math.min(W-basket.w/2-12,previous.x));
+            basket.catches=previous.catches;
+          }
+          const ratio=itemScale()/oldScale;
+          for(const item of items){
+            item.y*=H/oldH;
+            item.speed*=H/oldH;
+            item.w*=ratio;
+            item.h*=ratio;
           }
         });
         resize.observe(host);
@@ -1775,7 +1797,9 @@
         const gripLight=isBot?'#8ef2e8':isTwoPlayer()?(isP2?'#7de0d8':'#ff9776'):'#e0a15f';
         const playerShield=!isBot&&(playMode==='2p-vs'?(state.players[isP2?'p2':'p1'].shield>0):(state.shield>0));
 
-        p.push();p.translate(Math.round(x+dx),Math.round(y));p.noStroke();
+        p.push();p.translate(Math.round(x+dx),Math.round(y));
+        if(compactPlayfield)p.scale(1,1.22);
+        p.noStroke();
 
         // Magnet aroma aura when active on main catcher
         if(!isBot&&playMode==='career'&&careerSpec.magnet.radius>0&&mode==='playing'){
@@ -1792,7 +1816,7 @@
         // Stacked caught potatoes sitting inside/on the tool
         for(let i=0;i<b.catches.length;i++){
           const c=b.catches[i],count=b.catches.length,slot=(i-(count-1)/2)*w*.24;
-          const size=H>700?1.16:0.98,bounce=c.life>0&&!reducedMotion?Math.sin(c.life/.6*Math.PI)*7:0;
+          const size=compactPlayfield?1.4:H>700?1.16:0.98,bounce=c.life>0&&!reducedMotion?Math.sin(c.life/.6*Math.PI)*7:0;
           const pool=c.slot===2?sprites.goldenP2:sprites.goldenP1;
           const frame=pool[c.life>.35?1:0];
           const yOff=tool==='spatula'?-24:tool==='tray'?-18:-10;
@@ -1892,19 +1916,20 @@
         const goal=state.career.targetScore||80;
         const pct=Math.min(1,state.score/goal);
         const cleared=state.score>=goal;
-        const bw=300,bx=(W-bw)/2,by=12;
+        const bw=compactPlayfield?700:300,bx=(W-bw)/2,by=compactPlayfield?94:12;
+        const bh=compactPlayfield?56:28;
         p.push();
         p.noStroke();
         p.fill('rgba(58,28,18,0.82)');
-        p.rect(bx,by,bw,28,5);
+        p.rect(bx,by,bw,bh,5);
         p.fill(cleared?'#3fa368':'#f5b841');
-        p.rect(bx+3,by+19,Math.max(4,(bw-6)*pct),6,3);
+        p.rect(bx+3,by+bh-12,Math.max(4,(bw-6)*pct),compactPlayfield?8:6,3);
         p.fill(cleared?'#b8f7cb':'#fff4dc');
         p.textFont('Pixel,Arial,sans-serif');
-        p.textSize(8);
+        p.textSize(compactPlayfield?23:8);
         p.textAlign(p.CENTER,p.CENTER);
         const label=cleared?`★ ${careerSpec.stageName} CLEARED! BONUS COINS ★`:`${careerSpec.stageName} · ${state.score}/${goal} PTS TO PROMOTE`;
-        p.text(label,W/2,by+10);
+        p.text(label,W/2,by+(compactPlayfield?21:10));
         p.pop();
       }
 
@@ -2028,11 +2053,11 @@
         for(const pt of particles){p.noStroke();p.fill(pt.color);p.rect(Math.round(pt.x),Math.round(pt.y),pt.size,pt.size);}
         for(const l of labels){
           p.push();p.drawingContext.globalAlpha=Math.min(1,l.life*2);
-          p.textAlign(p.CENTER);p.textStyle(p.BOLD);p.textFont('monospace');p.textSize(H>700?28:22);
+          p.textAlign(p.CENTER);p.textStyle(p.BOLD);p.textFont('monospace');p.textSize(compactPlayfield?34:H>700?28:22);
           p.stroke('#fff5db');p.strokeWeight(4);p.fill(l.color);p.text(l.text,l.x,l.y);p.pop();
         }
 
-        if(mode==='playing'&&state.elapsed<4){
+        if(mode==='playing'&&state.elapsed<4&&!compactPlayfield){
           p.fill('#fff8e6');p.stroke('#542918');p.strokeWeight(3);
           p.textFont('monospace');p.textStyle(p.BOLD);p.textSize(H>700?18:13);p.textAlign(p.CENTER);
           const msg=isTwoPlayer()?'P1 [A/D]  ·  P2 [←/→ OR MOUSE]  ·  [ESC] EXIT':
