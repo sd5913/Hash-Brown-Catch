@@ -4,9 +4,13 @@
 
 From the lobby choose **Play**, pick one of four illustrated mode cards, review its one-time guide, and select **Start game**. Career opens its own stage and gear setup after selection. The lobby also opens the Shop, Avatar Studio, on-device Leaderboard, and Settings. In Settings you can switch between English, Simplified Chinese, Traditional Chinese, and Italian.
 
+## Install from your browser
+
+The Arcade Edition is an installable Progressive Web App (PWA).
+
 | Device | Installation |
 | --- | --- |
-| iPhone / iPad | Open the online link in Safari and choose Share → Add to Home Screen. |
+| iPhone / iPad | Open the online link in Safari and choose Share → Add to Home Screen. Enable Open as Web App if shown. |
 | Android | Open the online link in Chrome and choose Install app or Add to Home screen. |
 | Windows / macOS | In a supporting desktop browser, use its install option or try Settings → Install game. |
 
@@ -16,10 +20,16 @@ The installed game launches from its own icon. The game requests fullscreen at t
 
 *Hash Brown Jamboree*, generated with Suno by Yueru (Crystal) Chen, loops after a player interaction. Use Settings → Music to control the track independently of sound effects. The mode cards use static pixel-art covers for Career progression, Solo Classic, Versus and Co-op.
 
+## Downloads and store availability
+
+The [App Edition ZIP](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip) contains the standalone web app files. Chrome, Edge and Safari install the PWA directly from the online link above.
+
+No app-store builds are currently published. An Android APK for direct installation requires a signed Android build. New Google Play submissions use a signed Android App Bundle (AAB). iPhone and iPad store distribution requires a signed iOS build and App Review.
+
 ## Included files
 
-Unzip and open `index.html` for a local copy. For the installable release, use the HTTPS link above or host this folder on HTTPS. The `app/` directory contains the original p5.js game plus the arcade lobby, app icons, manifest, and offline worker.
+Unzip and open `index.html` for a local copy. For the installable release, use the HTTPS link above or host this folder on HTTPS. The App Edition files contain the original p5.js game plus the arcade lobby, app icons, manifest, and offline worker.
 
 ## Credits
 
-Hash Brown Catch / Crunch Club by the SD5913 team Chen / Ma / Li. Visual direction by Chen Yueru. Asset and library license files are in `app/assets/`.
+Hash Brown Catch / Crunch Club by the SD5913 team Chen / Ma / Li. Visual direction by Chen Yueru. Asset and library license files are in `assets/`.
