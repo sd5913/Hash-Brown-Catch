@@ -117,6 +117,12 @@ Crystal completed the response to the 26 November feedback and published the sta
 - Qianran (Renna) Ma — Write the BGM descriptions, organize player playtest feedback, and document game issues.
 - Jiarui (Sherry) Li — Develop new skins and levels.
 
+### 2026-11-30 — Music integration and App gameplay previews
+
+*Hash Brown Jamboree*, generated with Suno by Yueru (Crystal) Chen, was added to the web and App editions as looping background music. Players can toggle music separately from sound effects.
+
+The App Edition's mode cards show short gameplay animations. Career previews equipment progression, Solo Classic shows a catcher collecting a golden hash brown and avoiding a burnt one, Versus shows basket collisions, and Co-op shows alternating catches. The App also respects the device's reduced-motion preference.
+
 ## Feedback and open issues
 
 The initial entries were compiled on 2026-11-16 from supplied conversation screenshots. Later entries reflect additional feedback reported by the team. These are retrospective informal records, not controlled usability sessions. Private screenshots, names and chat handles of external contacts are omitted. Participant totals are not inferred from message counts; the same external contact may appear on multiple dates. Devices, browsers and exact build identifiers were not supplied.

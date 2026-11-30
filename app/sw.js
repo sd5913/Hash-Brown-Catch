@@ -1,12 +1,12 @@
-const cacheName = 'hash-brown-standalone-app-20261130-v3';
+const cacheName = 'hash-brown-standalone-app-20261130-v4';
 const shell = './index.html';
 const files = [
-  shell, './app-storage.js', './app.css?v=diner2', './app.js?v=diner2', './manifest.webmanifest',
+  shell, './app-storage.js', './app.css?v=jamboree1', './app.js?v=diner2', './manifest.webmanifest', './mode-previews.js?v=jamboree1', './music.js?v=jamboree1',
   './style.css', './shop.css', './arcade.css?v=header118',
   './chinese-type.css?v=display-actions', './i18n.js?v=italiano1',
   './game-core.js', './economy.js', './arcade.js', './game.js?v=diner2', './shop.js',
   ...['app-192.png', 'app-512.png', 'p5.min.js', 'pixel.ttf', 'fusion-hans.woff2', 'fusion-hant.woff2', 'favicon.svg',
-    'diner.png', 'midnight-diner.png', 'strawberry-diner.png',
+    'hash-brown-jamboree.mp3', 'diner.png', 'midnight-diner.png', 'strawberry-diner.png',
     'scene-street.png', 'scene-wallace.png', 'scene-burgerking.png',
     'scene-mcd.png', 'scene-kfc.png', 'scene-bluefrog.png'].map(name => './assets/' + name)
 ];
@@ -33,6 +33,23 @@ self.addEventListener('fetch', event => {
   if (gameNavigation) {
     event.respondWith(fetch(request).catch(async () => (await caches.open(cacheName)).match(shell)));
   } else if (cachedURLs.has(url.href)) {
-    event.respondWith(fetch(request).catch(async () => (await caches.open(cacheName)).match(request)));
+    event.respondWith(fetch(request).catch(async () => {
+      const cached = await (await caches.open(cacheName)).match(request);
+      // Media elements may issue byte-range probes when loading or looping.
+      if (cached && url.pathname.endsWith('.mp3')) {
+        const range = /^bytes=(\d+)-(\d*)$/.exec(request.headers.get('Range') || '');
+        if (range) {
+          const data = await cached.arrayBuffer();
+          const start = Number(range[1]);
+          const end = Math.min(range[2] ? Number(range[2]) : data.byteLength - 1, data.byteLength - 1);
+          if (start > end) return new Response(null, {status:416, headers:{'Content-Range':'bytes */'+data.byteLength}});
+          return new Response(data.slice(start,end+1), {
+            status:206,
+            headers:{'Content-Type':'audio/mpeg','Content-Range':'bytes '+start+'-'+end+'/'+data.byteLength,'Content-Length':String(end-start+1)}
+          });
+        }
+      }
+      return cached || Response.error();
+    }));
   }
 });
