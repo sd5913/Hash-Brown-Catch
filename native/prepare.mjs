@@ -29,6 +29,11 @@ cap('sync', platform);
 
 const icon = join(web, 'assets', 'app-512.png');
 if (platform === 'android') {
+  const gradle = 'android/app/build.gradle';
+  const buildSetup = readFileSync(gradle, 'utf8');
+  if (!buildSetup.includes('buildToolsVersion')) {
+    writeFileSync(gradle, buildSetup.replace('android {', 'android {\n    buildToolsVersion "36.0.0"'));
+  }
   const res = 'android/app/src/main/res';
   const sizes = { mdpi: 48, hdpi: 72, xhdpi: 96, xxhdpi: 144, xxxhdpi: 192 };
   for (const [density, width] of Object.entries(sizes)) {
