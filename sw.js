@@ -1,10 +1,10 @@
-const cacheName = 'hash-brown-standalone-app-20261130-v2';
+const cacheName = 'hash-brown-standalone-app-20261130-v3';
 const shell = './index.html';
 const files = [
-  shell, './app-storage.js', './app.css', './app.js', './manifest.webmanifest',
+  shell, './app-storage.js', './app.css?v=diner2', './app.js?v=diner2', './manifest.webmanifest',
   './style.css', './shop.css', './arcade.css?v=header118',
   './chinese-type.css?v=display-actions', './i18n.js?v=italiano1',
-  './game-core.js', './economy.js', './arcade.js', './game.js', './shop.js',
+  './game-core.js', './economy.js', './arcade.js', './game.js?v=diner2', './shop.js',
   ...['app-192.png', 'app-512.png', 'p5.min.js', 'pixel.ttf', 'fusion-hans.woff2', 'fusion-hant.woff2', 'favicon.svg',
     'diner.png', 'midnight-diner.png', 'strawberry-diner.png',
     'scene-street.png', 'scene-wallace.png', 'scene-burgerking.png',
