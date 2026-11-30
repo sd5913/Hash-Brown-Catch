@@ -4,11 +4,11 @@ A pixel-art breakfast arcade: catch golden hash browns, dodge burnt bites and bo
 
 **[🌍 Play the Web Version](https://sd5913.github.io/Hash-Brown-Catch/game/)** · [English](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=en) · [Simplified Chinese](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=zh) · [Traditional Chinese](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=zh-HK) · [Italian](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=it)
 
-**[🎮 Play the App Edition Online](https://sd5913.github.io/Hash-Brown-Catch/app/)** · **[↓ Download the App Edition Files (ZIP)](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip)**
+**[🎮 Play the App Edition Online](https://sd5913.github.io/Hash-Brown-Catch/app/)**
 
-**[↓ Download Android Test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/android-test-v1.0.0/Hash-Brown-Catch-test.apk)**
+**[📁 Download the App Edition Files (ZIP)](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip)** · **[⬇️ Download Android Test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/android-test-v1.0.0/Hash-Brown-Catch-test.apk)**
 
-**[PROJECT RECORD](docs/project-record.md)** · [Team board](https://github.com/orgs/sd5913/projects/6)
+**[PROJECT RECORD](docs/project-record.md)** · **[Team board](https://github.com/orgs/sd5913/projects/6)**
 
 ## Version update · 30 November 2026
 
