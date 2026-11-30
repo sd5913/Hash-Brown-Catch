@@ -223,3 +223,9 @@ html[data-arcade-app] {
 }
 @media (prefers-reduced-motion: reduce) { #app-mascot { animation: none; } }
 
+
+@media (max-width:600px) and (orientation:portrait) {
+  [data-arcade-app="game"] .score-cell > span,
+  [data-arcade-app="game"] .timer-cell > span { font-size: 8px; letter-spacing: .03em; }
+  [data-arcade-app="game"] .game-bottom { display: none; }
+}
