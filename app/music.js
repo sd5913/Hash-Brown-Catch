@@ -1,55 +1,60 @@
 (() => {
   const buttons = [...document.querySelectorAll('[data-music-toggle]')];
-  const storage = window.CrunchAppStorage || {
-    getItem: key => localStorage.getItem(key),
-    setItem: (key, value) => localStorage.setItem(key, value)
-  };
-  const music = new Audio();
-  music.preload = 'none';
+  const storage = window.CrunchAppStorage || localStorage;
+  const music = document.createElement('audio');
+  music.id = 'jamboree-audio';
+  music.hidden = true;
+  music.preload = 'auto';
   music.src = 'assets/hash-brown-jamboree.mp3';
   music.loop = true;
-  music.volume = 0.27;
+  music.volume = 0.45;
+  document.body.append(music);
 
   const key = 'crunch-bgm-enabled';
   let enabled = true;
-  let started = false;
   try { enabled = storage.getItem(key) !== 'false'; } catch {}
   const labels = {
-    en: ['Music', 'Background music'],
-    zh: ['音乐', '背景音乐'],
-    'zh-HK': ['音樂', '背景音樂'],
-    it: ['Musica', 'Musica di sottofondo']
+    en: ['Music', 'Background music', 'Tap to play background music'],
+    zh: ['音乐', '背景音乐', '轻触即可播放背景音乐'],
+    'zh-HK': ['音樂', '背景音樂', '輕觸即可播放背景音樂'],
+    it: ['Musica', 'Musica di sottofondo', 'Tocca per avviare la musica']
   };
   function refresh() {
-    const [label, name] = labels[window.CrunchI18n?.language] || labels.en;
+    const [label, name, prompt] = labels[window.CrunchI18n?.language] || labels.en;
     for (const button of buttons) {
       button.querySelector('[data-music-label]').textContent = label;
       button.setAttribute('aria-label', name);
-      button.setAttribute('aria-pressed', String(enabled));
-      button.title = 'Hash Brown Jamboree';
+      button.setAttribute('aria-pressed', String(enabled && !music.paused));
+      button.dataset.musicState = !enabled ? 'off' : music.paused ? 'ready' : 'playing';
+      button.title = enabled && music.paused ? prompt : 'Hash Brown Jamboree';
     }
   }
   function play() {
-    if (!enabled || document.hidden) return;
-    started = true;
-    music.play().catch(() => {});
+    if (!enabled || document.hidden || !music.paused) return;
+    music.play().then(refresh, refresh);
   }
+  function unlock(event) {
+    if (!event.target.closest?.('[data-music-toggle]')) play();
+  }
+
   for (const button of buttons) {
     button.addEventListener('click', () => {
-      enabled = music.paused && (!started || enabled) ? true : !enabled;
+      enabled = music.paused;
+      try { storage.setItem(key, String(enabled)); } catch {}
       if (enabled) play();
       else music.pause();
-      try { storage.setItem(key, String(enabled)); } catch {}
       refresh();
     });
   }
-  for (const id of ['app-play', 'app-start', 'start-button', 'replay-button']) {
-    document.getElementById(id)?.addEventListener('click', play, {capture:true});
-  }
+  document.addEventListener('click', unlock, true);
+  document.addEventListener('keydown', unlock, true);
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) music.pause();
-    else if (started && enabled) play();
+    else play();
   });
+  music.addEventListener('playing', refresh);
+  music.addEventListener('pause', refresh);
   window.addEventListener('crunch-language-change', refresh);
   refresh();
+  play();
 })();

@@ -1,7 +1,7 @@
-const cacheName = 'hash-brown-standalone-app-20261130-v4';
+const cacheName = 'hash-brown-standalone-app-20261130-v5';
 const shell = './index.html';
 const files = [
-  shell, './app-storage.js', './app.css?v=jamboree1', './app.js?v=diner2', './manifest.webmanifest', './mode-previews.js?v=jamboree1', './music.js?v=jamboree1',
+  shell, './app-storage.js', './app.css?v=jamboree2', './app.js?v=diner2', './manifest.webmanifest', './mode-previews.js?v=jamboree2', './music.js?v=jamboree2', './music.css?v=jamboree2',
   './style.css', './shop.css', './arcade.css?v=header118',
   './chinese-type.css?v=display-actions', './i18n.js?v=italiano1',
   './game-core.js', './economy.js', './arcade.js', './game.js?v=diner2', './shop.js',
@@ -13,7 +13,7 @@ const files = [
 const cachedURLs = new Set(files.map(file => new URL(file, self.registration.scope).href));
 
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(cacheName).then(cache => cache.addAll(files)));
+  event.waitUntil(caches.open(cacheName).then(cache => cache.addAll(files)).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {

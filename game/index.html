@@ -21,7 +21,8 @@
 <style>.stage-banner{padding:10px 18px;text-align:center;background:#733e2b;color:#fff5df;font:600 12px/1.6 monospace;letter-spacing:.04em}.stage-note{padding:14px 18px;background:#fff1cf;border:1px solid #dec9a2;border-radius:10px;font:14px/1.6 monospace;margin:12px 0}.stage-note a{color:#843b24} [hidden]{display:none!important}</style>
 <style>#language-toggle{min-width:66px;position:relative;z-index:20}.language-dock{position:fixed!important;right:16px;top:12px;z-index:2147483647!important;background:#fff3d4;border:2px solid #8d392b;padding:10px 16px;border-radius:8px;color:#733e2b;cursor:pointer}dialog .language-dock{position:absolute!important;top:14px;right:54px}html.i18n-loading body{visibility:hidden}</style>
 <link rel="stylesheet" href="chinese-type.css?v=display-actions"/>
-<script defer src="music.js?v=jamboree1"></script>
+<link rel="stylesheet" href="music.css?v=jamboree2"/>
+<script defer src="music.js?v=jamboree2"></script>
 </head>
 <body>
 <header class="site-header">
@@ -38,7 +39,6 @@
     <button aria-label="Customize pixel potato avatar" class="arcade-pill" id="avatar-button" type="button"><i aria-hidden="true">✦</i><span>PIXEL FACE</span></button>
     <button aria-label="Open Hall of Fame leaderboard" class="arcade-pill" id="leaderboard-button" type="button"><i aria-hidden="true">♛</i><span>TOP BOARD</span></button>
     <button aria-label="Open the shop" class="wallet-button" id="shop-button" type="button"><span>SHOP</span> <b>◈ <span id="wallet-coins">000</span></b></button>
-    <button type="button" class="arcade-pill" data-user-text data-music-toggle aria-pressed="true"><span aria-hidden="true">♫</span> <span data-music-label>Music</span></button>
     <button class="text-button" id="how-button" type="button">How to play <span aria-hidden="true">↗</span></button>
   </div>
 </header>
@@ -60,6 +60,7 @@
     <div class="score-cell coin-cell"><span>RUN COINS</span><strong id="run-coins">000</strong></div>
     <div class="timer-cell"><span>TIME LEFT</span><strong id="timer">00:45</strong></div>
     <div class="game-controls">
+      <button type="button" class="icon-button" data-user-text data-music-toggle aria-pressed="false"><span aria-hidden="true" data-music-icon>♫</span><span data-music-label>Music</span></button>
       <button aria-label="Mute sound" aria-pressed="false" class="icon-button" id="sound-button" title="Mute sound" type="button">♪</button>
       <button aria-label="Pause game" class="icon-button" disabled="" id="pause-button" title="Pause game (SPACE)" type="button">Ⅱ</button>
       <button aria-label="Exit to menu (ESC)" class="icon-button exit-btn" disabled="" id="exit-button" title="Exit to menu (ESC)" type="button">✕</button>
