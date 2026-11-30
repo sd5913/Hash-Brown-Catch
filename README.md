@@ -6,6 +6,8 @@ A pixel-art breakfast arcade: catch golden hash browns, dodge burnt bites and bo
 
 **[🎮 Play the App Edition Online](https://sd5913.github.io/Hash-Brown-Catch/app/)** · **[↓ Download the App Edition Files (ZIP)](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip)**
 
+**[↓ Download Android Test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/android-test-v1.0.0/Hash-Brown-Catch-test.apk)**
+
 **[PROJECT RECORD](docs/project-record.md)** · [Team board](https://github.com/orgs/sd5913/projects/6)
 
 ## Version update · 30 November 2026
@@ -14,7 +16,7 @@ A pixel-art breakfast arcade: catch golden hash browns, dodge burnt bites and bo
 
 **Music and mode previews.** Both editions now play *Hash Brown Jamboree*, generated with Suno. Music starts after a player interaction and has its own toggle. The App Edition's mode cards use four static pixel-art covers to illustrate Career progression, Solo Classic, Versus and Co-op.
 
-**Install the PWA** from the browser using the [installation guide](app/README.md#install-from-your-browser). The ZIP contains the standalone web app files for local play. APK, AAB and App Store builds are not currently published.
+**Install the PWA** from the browser using the [installation guide](app/README.md#install-from-your-browser). The ZIP contains the standalone web app files for local play. The Android test APK is available from GitHub Releases. Google Play and App Store builds are not currently published.
 
 ## The game
 
