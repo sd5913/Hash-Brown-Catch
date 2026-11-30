@@ -24,8 +24,10 @@
 <link rel="stylesheet" href="chinese-type.css?v=display-actions"/>
 <link rel="apple-touch-icon" href="assets/app-192.png"/>
 <meta name="apple-mobile-web-app-capable" content="yes"/>
-<link rel="stylesheet" href="app.css?v=diner2"/>
+<link rel="stylesheet" href="app.css?v=jamboree1"/>
 <script defer src="app.js?v=diner2"></script>
+<script defer src="mode-previews.js?v=jamboree1"></script>
+<script defer src="music.js?v=jamboree1"></script>
 </head>
 <body>
 <header class="site-header">
@@ -67,16 +69,16 @@
 </div>
 <section id="app-modes" hidden aria-labelledby="app-mode-heading">
     <button class="app-mode-card" type="button" data-app-mode="career">
-      <i aria-hidden="true">★</i><strong data-app="career">Career</strong><span data-app="careerDesc">Upgrade gear and climb six kitchens.</span>
+      <canvas aria-hidden="true" width="160" height="61"></canvas><strong data-app="career">Career</strong><span data-app="careerDesc">Upgrade gear and climb six kitchens.</span>
     </button>
     <button class="app-mode-card" type="button" data-app-mode="1p">
-      <i aria-hidden="true">◆</i><strong data-app="solo">Solo Classic</strong><span data-app="soloDesc">Catch golden hash browns and beat your best.</span>
+      <canvas aria-hidden="true" width="160" height="61"></canvas><strong data-app="solo">Solo Classic</strong><span data-app="soloDesc">Catch golden hash browns and beat your best.</span>
     </button>
     <button class="app-mode-card" type="button" data-app-mode="2p-vs">
-      <i aria-hidden="true">⚡</i><strong data-app="versus">Versus</strong><span data-app="versusDesc">Two baskets. One winner.</span>
+      <canvas aria-hidden="true" width="160" height="61"></canvas><strong data-app="versus">Versus</strong><span data-app="versusDesc">Two baskets. One winner.</span>
     </button>
     <button class="app-mode-card" type="button" data-app-mode="2p-coop">
-      <i aria-hidden="true">✦</i><strong data-app="coop">Co-op</strong><span data-app="coopDesc">Alternate catches to earn relay bonuses.</span>
+      <canvas aria-hidden="true" width="160" height="61"></canvas><strong data-app="coop">Co-op</strong><span data-app="coopDesc">Alternate catches to earn relay bonuses.</span>
     </button>
 </section>
 <section aria-labelledby="page-title" class="intro">
@@ -309,6 +311,7 @@
     <button type="button" id="app-close-settings" class="dialog-close icon-button" data-app-aria="close" aria-label="Close">×</button>
     <h2 id="app-settings-title" data-app="settings">Settings</h2>
     <div class="app-settings-list">
+      <button type="button"  data-user-text data-music-toggle aria-pressed="true"><span aria-hidden="true">♫</span> <span data-music-label>Music</span></button>
       <button type="button" id="app-sound" data-app="sound" aria-pressed="true">Sound</button>
       <button type="button" id="app-fullscreen" data-app="fullscreen" aria-pressed="false">Fullscreen</button>
       <button type="button" id="app-install" data-app="install">Install game</button>
