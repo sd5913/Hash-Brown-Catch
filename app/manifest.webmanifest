@@ -1,9 +1,9 @@
 {
-  "id": "./?app=1",
+  "id": "./",
   "name": "Hash Brown Catch",
   "short_name": "Hash Brown",
   "description": "A pixel-art breakfast arcade",
-  "start_url": "./?app=1",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "display_override": ["fullscreen", "standalone"],

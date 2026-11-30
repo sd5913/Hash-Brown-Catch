@@ -1,7 +1,7 @@
-const cacheName = 'hash-brown-arcade-app-20261130-v1';
+const cacheName = 'hash-brown-standalone-app-20261130-v1';
 const shell = './index.html';
 const files = [
-  shell, './app.css', './app.js', './manifest.webmanifest',
+  shell, './app-storage.js', './app.css', './app.js', './manifest.webmanifest',
   './style.css', './shop.css', './arcade.css?v=header118',
   './chinese-type.css?v=display-actions', './i18n.js?v=italiano1',
   './game-core.js', './economy.js', './arcade.js', './game.js', './shop.js',
@@ -18,7 +18,7 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
     for (const key of await caches.keys()) {
-      if (key.startsWith('hash-brown-arcade-app-') && key !== cacheName) await caches.delete(key);
+      if (key.startsWith('hash-brown-standalone-app-') && key !== cacheName) await caches.delete(key);
     }
     await self.clients.claim();
   })());

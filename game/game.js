@@ -65,16 +65,6 @@
       g.fillRect(8,6,22,6);g.fillRect(10,12,3,6);g.fillRect(19,12,3,4);g.fillRect(27,12,2,7);
       g.fillStyle='#ffe891';
       g.fillRect(15,6,8,5);g.fillRect(16,7,6,3);
-    }else{
-      const palette={matcha:['#386030','#78a44c','#d0e89a'],berry:['#852953','#dc557f','#ffd0de'],cocoa:['#4e292a','#87504a','#e2b587'],ube:['#52356e','#9263bd','#ead1ff']}[flavour];
-      if(!palette)return;
-      const [shadow,color,glint]=palette;
-      g.fillStyle=shadow;
-      g.fillRect(8,8,24,7);g.fillRect(11,15,6,4);g.fillRect(24,15,5,3);
-      g.fillStyle=color;
-      g.fillRect(9,7,22,7);g.fillRect(12,13,4,5);g.fillRect(25,13,3,4);
-      g.fillStyle=glint;
-      g.fillRect(12,8,5,2);g.fillRect(21,10,3,2);g.fillRect(26,8,2,1);
     }
   }
 
@@ -830,7 +820,6 @@
       paused:'COFFEE BREAK — TIMER PAUSED (ESC TO EXIT)',
       results:'SHIFT COMPLETE — PRESS R FOR NEXT SHIFT OR ESC FOR MENU'
     }[next];
-    if(document.documentElement.dataset.arcadeApp)window.dispatchEvent(new CustomEvent('crunch-app-state',{detail:next}));
   }
 
   function begin(){
@@ -902,7 +891,7 @@
     $('game-status').textContent='EXITED TO MENU · READY FOR NEXT ORDER';
     sound('click');
     announce('Exited current game and returned to the main menu.');
-    if(!document.documentElement.dataset.arcadeApp)$('start-button').focus({preventScroll:true});
+    $('start-button').focus({preventScroll:true});
   }
 
   function defaultEntryName(){
@@ -1122,7 +1111,7 @@
   $('fullscreen-button').addEventListener('click',async()=>{
     try{
       if(document.fullscreenElement)await document.exitFullscreen();
-      else await (document.documentElement.dataset.arcadeApp?document.documentElement:document.querySelector('.game-shell')).requestFullscreen();
+      else await document.querySelector('.game-shell').requestFullscreen();
     }catch{announce('Fullscreen is not available in this browser.');}
   });
   document.addEventListener('fullscreenchange',()=>{
@@ -1694,32 +1683,22 @@
   renderMiniBoard();
   show('menu');
 
-  function canvasHeight(rect){
-    if(document.documentElement.dataset.arcadeApp&&rect.width&&rect.height){
-      return Math.max(470,Math.min(1600,Math.round(W*rect.height/rect.width)));
-    }
-    return rect.width<500?1128:600;
-  }
-
   function boot(){
     if(typeof window.p5==='undefined'){$('loading-error').hidden=false;return;}
     sketch=new p5(p=>{
       p.setup=()=>{
         const host=$('canvas-host'),rect=host.getBoundingClientRect();
-        W=960;H=canvasHeight(rect);
+        W=960;H=rect.width<500?1128:600;
         setupBaskets();
         const c=p.createCanvas(W,H);c.parent(host);p.pixelDensity(1);p.noSmooth();p.frameRate(60);
         applySceneNow();
 
-        const touchPlayers=new Map();
-        window.addEventListener('crunch-app-state',()=>touchPlayers.clear());
         const position=e=>{const r=c.elt.getBoundingClientRect();return (e.clientX-r.left)/r.width*W;};
         c.elt.addEventListener('pointerdown',e=>{
           if(mode!=='playing')return;
           e.preventDefault();dragging=true;
           const px=position(e);
-          if(isTwoPlayer()&&e.pointerType!=='mouse')touchPlayers.set(e.pointerId,px<W*0.5?1:2);
-          if(touchPlayers.get(e.pointerId)===1){
+          if(isTwoPlayer()&&e.pointerType!=='mouse'&&px<W*0.48){
             baskets[0].x=Math.max(baskets[0].w/2+12,Math.min(W-baskets[0].w/2-12,px));
           }else{
             pointer=px;
@@ -1731,17 +1710,17 @@
         c.elt.addEventListener('pointermove',e=>{
           if(mode!=='playing')return;
           const px=position(e);
-          if(touchPlayers.get(e.pointerId)===1){
+          if(isTwoPlayer()&&dragging&&e.pointerType!=='mouse'&&px<W*0.48){
             baskets[0].x=Math.max(baskets[0].w/2+12,Math.min(W-baskets[0].w/2-12,px));
-          }else if(touchPlayers.get(e.pointerId)===2||(dragging&&!isTwoPlayer())||e.pointerType==='mouse'){
+          }else if(dragging||e.pointerType==='mouse'){
             pointer=px;
           }
         });
-        const release=e=>{touchPlayers.delete(e.pointerId);dragging=false;};
-        c.elt.addEventListener('lostpointercapture',release);
+        c.elt.addEventListener('pointerup',()=>{dragging=false;});
+        c.elt.addEventListener('pointercancel',()=>{dragging=false;});
 
         const resize=new ResizeObserver(()=>{
-          const r=host.getBoundingClientRect(),height=canvasHeight(r);
+          const r=host.getBoundingClientRect(),height=r.width<500?1128:600;
           if(height!==H){
             const oldH=H;H=height;p.resizeCanvas(W,H);
             setupBaskets();

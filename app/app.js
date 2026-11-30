@@ -71,7 +71,7 @@
   screen('home');
 
   let wantsFullscreen = true;
-  try { wantsFullscreen = localStorage.getItem('crunch-app-fullscreen') !== 'false'; } catch {}
+  try { wantsFullscreen = CrunchAppStorage.getItem('crunch-app-fullscreen') !== 'false'; } catch {}
   function enterFullscreen() {
     if (navigator.standalone || matchMedia('(display-mode: fullscreen)').matches || document.fullscreenElement) return;
     root.requestFullscreen?.()?.catch(() => {});
@@ -121,7 +121,7 @@
   });
   $('app-fullscreen').addEventListener('click', () => {
     wantsFullscreen = !wantsFullscreen;
-    try { localStorage.setItem('crunch-app-fullscreen', String(wantsFullscreen)); } catch {}
+    try { CrunchAppStorage.setItem('crunch-app-fullscreen', String(wantsFullscreen)); } catch {}
     $('app-fullscreen').setAttribute('aria-pressed', String(wantsFullscreen));
     if (!wantsFullscreen && document.fullscreenElement) document.exitFullscreen().catch(() => {});
   });

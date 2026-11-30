@@ -1015,54 +1015,7 @@ function translateItalian(raw){
  itCache.set(raw,text);
  return text;
 }
-const appTranslations = {
-  "APP MODE": [
-    "安装版",
-    "安裝版",
-    "VERSIONE APP"
-  ],
-  "Matcha Crunch": [
-    "抹茶脆脆",
-    "抹茶脆脆",
-    "Croccante al matcha"
-  ],
-  "Berry Swirl": [
-    "莓果旋风",
-    "莓果旋風",
-    "Vortice ai lamponi"
-  ],
-  "Cocoa Drizzle": [
-    "可可淋酱",
-    "可可淋醬",
-    "Glassa al cacao"
-  ],
-  "Ube Frost": [
-    "紫薯糖霜",
-    "紫薯糖霜",
-    "Glassa all’ube"
-  ],
-  "Green tea glaze.": [
-    "抹茶色糖衣。",
-    "抹茶色糖衣。",
-    "Glassa al tè verde."
-  ],
-  "Pink raspberry icing.": [
-    "粉红莓果糖霜。",
-    "粉紅莓果糖霜。",
-    "Glassa rosa ai lamponi."
-  ],
-  "Bittersweet chocolate drizzle.": [
-    "香浓微苦的巧克力酱。",
-    "香濃微苦的朱古力醬。",
-    "Copertura al cioccolato fondente."
-  ],
-  "Purple yam frosting.": [
-    "绵密的紫薯糖霜。",
-    "綿密的紫薯糖霜。",
-    "Glassa di patata viola."
-  ]
-};
-function t(value){const raw=String(value??'');const app=appTranslations[raw];if(app&&language!=='en')return app[language==='it'?2:language==='zh-HK'?1:0];if(language==='en')return raw;if(language==='it')return translateItalian(raw);if(!cache.has(raw))cache.set(raw,zh(raw));return language==='zh-HK'?traditional(cache.get(raw)):cache.get(raw);}
+function t(value){const raw=String(value??'');if(language==='en')return raw;if(language==='it')return translateItalian(raw);if(!cache.has(raw))cache.set(raw,zh(raw));return language==='zh-HK'?traditional(cache.get(raw)):cache.get(raw);}
 function skip(node){return node.parentElement?.closest('script,style,kbd,.brand,[data-user-text],[data-language-control]');}
 function textNode(node){if(skip(node)||!node.nodeValue?.trim())return;const old=originals.get(node);const raw=old&&old.last===node.nodeValue?old.raw:node.nodeValue;const next=raw.replace(/\S[\s\S]*\S|\S/,m=>t(m));originals.set(node,{raw,last:next});if(node.nodeValue!==next)node.nodeValue=next;}
 function element(el){if(!el.getAttribute||el.closest('script,style,[data-user-text],[data-language-control]'))return;let record=attributes.get(el)||{};for(const name of ['title','aria-label','placeholder','alt']){if(!el.hasAttribute(name))continue;const value=el.getAttribute(name),old=record[name],raw=old&&old.last===value?old.raw:value,next=t(raw);record[name]={raw,last:next};if(next!==value)el.setAttribute(name,next);}attributes.set(el,record);}
