@@ -208,7 +208,7 @@ html[data-arcade-app] {
   box-shadow: none;
 }
 [data-arcade-app="game"] .scoreboard { flex: none; }
-[data-arcade-app="game"] .playfield { flex: 1; min-height: 0; width: 100%; aspect-ratio: auto; }
+[data-arcade-app="game"] .playfield { flex: 1; min-height: 0; width: 100%; aspect-ratio: auto; background-size: cover; background-position: center 70%; background-repeat: no-repeat; }
 [data-arcade-app="game"] .game-bottom { flex: none; }
 [data-arcade-app="game"] .screen-layer { overflow: auto; align-items: safe center; }
 [data-arcade-app="game"] .scoreboard .icon-button { min-width: 34px; height: 35px; }
