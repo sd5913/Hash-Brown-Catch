@@ -131,7 +131,7 @@ The initial entries were compiled on 2026-11-16 from supplied conversation scree
 | 2026-11-16 | Crystal, internal team play | Tried the two-player prototype and described separate controls on one computer. | Record as local same-screen multiplayer. |
 | 2026-11-16 | Crystal and Renna, internal team play | Purchased skin did not appear to apply; Renna reported the same outcome after trying it. | Original defect report; see the later team-entered retest and current release notes. |
 | 2026-11-17 | Sherry, internal team work | Fixed the skin purchase/equip failure; external players invited to playtest. | Team-reported fix and successful retest. Device, browser and tested cosmetic were not recorded; this is not an independent verification. |
-| 2026-11-26 | Player feedback relayed by the team | Suggested launching the game directly from a phone's home screen and playing fullscreen for a dedicated game app experience. | Crystal completed and published the standalone App Edition on 2026-11-30. The game requests fullscreen at the start of a round where supported. [Play the App Edition](https://sd5913.github.io/Hash-Brown-Catch/app/) |
+| 2026-11-26 | Player feedback relayed by the team | Suggested launching the game directly from a phone's home screen and playing fullscreen for a dedicated game app experience. | Completed and published the standalone App Edition on 2026-11-30. The game requests fullscreen at the start of a round where supported. [Play the App Edition](https://sd5913.github.io/Hash-Brown-Catch/app/) |
 
 ### Follow-up: purchased skin not visibly applied
 
