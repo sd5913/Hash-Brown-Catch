@@ -29,6 +29,13 @@ cap('sync', platform);
 
 const icon = join(web, 'assets', 'app-512.png');
 if (platform === 'android') {
+  const rootGradle = 'android/build.gradle';
+  const repositories = readFileSync(rootGradle, 'utf8');
+  const centralMirror = 'https://maven-central.storage-download.googleapis.com/maven2';
+  if (!repositories.includes(centralMirror)) {
+    writeFileSync(rootGradle, repositories.replaceAll('mavenCentral()', 
+      "maven { url '" + centralMirror + "' }\n        mavenCentral()"));
+  }
   const gradle = 'android/app/build.gradle';
   const buildSetup = readFileSync(gradle, 'utf8');
   if (!buildSetup.includes('buildToolsVersion')) {
