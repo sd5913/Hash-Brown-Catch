@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="notranslate" name="google"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <meta content="#f9f1df" name="theme-color"/>
 <meta content="Small potato. Big feelings. Climb the 6-stage Career from Street Cart to Wallace, Burger King, McD, KFC &amp; Blue Frog, upgrade from spatula to twin auto-catchers, bake your pixel face, and rule the leaderboard!" name="description"/>
 <title>Hash Brown Catch - 2026-11-19</title>
@@ -21,6 +21,15 @@
 <style>.stage-banner{padding:10px 18px;text-align:center;background:#733e2b;color:#fff5df;font:600 12px/1.6 monospace;letter-spacing:.04em}.stage-note{padding:14px 18px;background:#fff1cf;border:1px solid #dec9a2;border-radius:10px;font:14px/1.6 monospace;margin:12px 0}.stage-note a{color:#843b24} [hidden]{display:none!important}</style>
 <style>#language-toggle{min-width:66px;position:relative;z-index:20}.language-dock{position:fixed!important;right:16px;top:12px;z-index:2147483647!important;background:#fff3d4;border:2px solid #8d392b;padding:10px 16px;border-radius:8px;color:#733e2b;cursor:pointer}dialog .language-dock{position:absolute!important;top:14px;right:54px}html.i18n-loading body{visibility:hidden}</style>
 <link rel="stylesheet" href="chinese-type.css?v=display-actions"/>
+<script>
+if (new URLSearchParams(location.search).get('app') === '1' ||
+    ['fullscreen','standalone'].some(mode => matchMedia('(display-mode: '+mode+')').matches) ||
+    navigator.standalone) document.documentElement.dataset.arcadeApp = 'home';
+</script>
+<link rel="apple-touch-icon" href="assets/app-192.png"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<link rel="stylesheet" href="app.css"/>
+<script defer src="app.js"></script>
 </head>
 <body>
 <header class="site-header">
@@ -32,6 +41,7 @@
       <button type="button" lang="zh-HK" data-lang="zh-HK" aria-pressed="false">繁中</button>
       <button type="button" lang="it" data-lang="it" aria-pressed="false">IT</button>
     </div>
+    <a class="arcade-pill" id="open-app-edition" href="?app=1"><span aria-hidden="true">🎮</span> <span>APP MODE</span></a>
     <span class="open-sign"><i></i> CAREER &amp; 1P/2P</span>
     <button aria-label="Open catcher and automation upgrade lab" class="arcade-pill upgrade-pill" id="upgrade-button" type="button"><i aria-hidden="true">⚡</i><span>UPGRADES</span></button>
     <button aria-label="Customize pixel potato avatar" class="arcade-pill" id="avatar-button" type="button"><i aria-hidden="true">✦</i><span>PIXEL FACE</span></button>
@@ -41,6 +51,25 @@
   </div>
 </header>
 <main>
+<section id="app-home" hidden aria-labelledby="app-title">
+  <div class="app-hero">
+    <div class="app-hero-copy">
+      <h1 id="app-title" data-app="title">HASH BROWN <span>CATCH!</span></h1>
+      <button class="primary-button app-play" id="app-play" type="button"><span aria-hidden="true">▶</span><span data-app="play">PLAY</span></button>
+    </div>
+    <div class="app-mascot-stage"><canvas id="app-mascot" width="220" height="240" aria-hidden="true"></canvas></div>
+  </div>
+  <nav class="app-dock" aria-label="Game menu" data-app-aria="menu">
+    <button type="button" data-open="shop-button"><i aria-hidden="true">◈</i><span data-app="shop">Shop</span></button>
+    <button type="button" data-open="avatar-button"><i aria-hidden="true">✦</i><span data-app="avatar">Avatar</span></button>
+    <button type="button" data-open="leaderboard-button"><i aria-hidden="true">♛</i><span data-app="board">Leaderboard</span></button>
+    <button type="button" id="app-settings"><i aria-hidden="true">⚙</i><span data-app="settings">Settings</span></button>
+  </nav>
+</section>
+<div id="app-mode-bar" hidden>
+  <button type="button" class="app-back" id="app-home-button"><span aria-hidden="true">←</span> <span data-app="home">Lobby</span></button>
+  <h1 data-app="choose">Choose a mode</h1>
+</div>
 <section aria-labelledby="page-title" class="intro">
   <div>
     <p class="eyebrow"><span class="checker-mini"></span> STREET STALL → WALLACE → BK → MCD → KFC → BLUE FROG</p>
@@ -224,6 +253,7 @@
       </div>
       <div class="mini-board-rows" id="mini-board-rows"></div>
     </div>
+    <button hidden type="button" class="primary-button app-play" id="app-start"><span aria-hidden="true">▶</span><span data-app="start">Start game</span></button>
     <div class="panel-footer">CLIMB HIGH. STAY CRISPY.<span>✦ &nbsp; ✦ &nbsp; ✦</span></div>
   </div>
 </aside>
@@ -257,6 +287,19 @@
 </footer>
 </main>
 
+<dialog id="app-settings-dialog" aria-labelledby="app-settings-title">
+  <div class="help-content">
+    <button type="button" id="app-close-settings" class="dialog-close icon-button" data-app-aria="close" aria-label="Close">×</button>
+    <h2 id="app-settings-title" data-app="settings">Settings</h2>
+    <div class="app-settings-list">
+      <button type="button" id="app-sound" data-app="sound" aria-pressed="true">Sound</button>
+      <button type="button" id="app-fullscreen" data-app="fullscreen" aria-pressed="false">Fullscreen</button>
+      <button type="button" id="app-install" data-app="install">Install game</button>
+      <button type="button" id="app-help" data-app="help">How to play</button>
+    </div>
+    <p id="app-install-note" data-app="installNote" role="status" hidden></p>
+  </div>
+</dialog>
 <dialog id="help-dialog">
   <div class="help-content">
     <button aria-label="Close instructions" class="dialog-close icon-button" id="close-help" type="button">×</button>
