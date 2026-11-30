@@ -1,0 +1,32 @@
+name: Publish Android test APK
+on:
+  push:
+    branches: [native-distribution]
+    paths: ['.github/workflows/publish-test-apk.yml']
+permissions:
+  actions: read
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: hash-brown-android
+          run-id: '46368685421'
+          github-token: ${{ github.token }}
+          path: distribution
+      - name: Publish the tested build
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          tag=android-test-v1.0.0
+          test -s distribution/Hash-Brown-Catch-test.apk
+          unzip -tq distribution/Hash-Brown-Catch-test.apk
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" --target 4308cdf03c3d7328007800aabae19d35f9f79017 --draft --prerelease --title "Hash Brown Catch 1.0.0 (Android test)" --notes "Download Hash-Brown-Catch-test.apk to install the Android test build. This is a debug-signed build for playtesting."
+          fi
+          gh release upload "$tag" distribution/Hash-Brown-Catch-test.apk
+          gh release edit "$tag" --draft=false --prerelease
