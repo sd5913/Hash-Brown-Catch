@@ -12,7 +12,7 @@ A pixel-art breakfast arcade: catch golden hash browns, dodge burnt bites and bo
 
 **Arcade App Edition.** Following player feedback on 26 November, We built and published a standalone installable edition that launches from its own icon and requests fullscreen at the start of a round on supported devices. It adds a dedicated lobby, mode selection, separate local saves and four unlockable skins. [App guide](app/README.md) · [Development timeline](docs/project-record.md#development-timeline)
 
-**Music and mode previews.** Both editions now play *Hash Brown Jamboree*, generated with Suno by Yueru (Crystal) Chen. Music starts after a player interaction and has its own toggle. The App Edition's mode cards use four static pixel-art covers to illustrate Career progression, Solo Classic, Versus and Co-op.
+**Music and mode previews.** Both editions now play *Hash Brown Jamboree*, generated with Suno. Music starts after a player interaction and has its own toggle. The App Edition's mode cards use four static pixel-art covers to illustrate Career progression, Solo Classic, Versus and Co-op.
 
 ## The game
 
