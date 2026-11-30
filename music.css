@@ -1,0 +1,41 @@
+.game-controls [data-music-toggle],
+.game-controls #sound-button {
+  position: relative;
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  padding: 0;
+  flex-shrink: 0;
+  line-height: 1;
+}
+.game-controls #sound-button { font-size: 0; }
+.game-controls #sound-button::before {
+  content: '◖';
+  font: bold 20px/1 Arial,sans-serif;
+}
+.game-controls #sound-button[aria-pressed="true"]::before { opacity: .65; }
+.game-controls [data-music-icon] { font: bold 16px/1 Arial,sans-serif; }
+[data-music-toggle][data-music-state="off"] [data-music-icon],
+.game-controls #sound-button[aria-pressed="true"]::after {
+  text-decoration: line-through;
+}
+.game-controls #sound-button[aria-pressed="true"]::after {
+  content: '';
+  position: absolute;
+  width: 14px;
+  border-top: 2px solid currentColor;
+  transform: rotate(-35deg);
+}
+.game-controls [data-music-state="ready"] { border-color: #ffc96b; }
+.game-controls [data-music-label] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (max-width:520px) {
+  .scoreboard { gap: 7px; }
+  .game-controls { gap: 3px; }
+}

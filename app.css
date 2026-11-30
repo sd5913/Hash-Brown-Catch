@@ -210,3 +210,5 @@ html[data-arcade-app] {
   .app-hero h1 { font-size: clamp(20px,5.5vw,28px); }
   .app-mode-card { grid-template-rows: minmax(45px,1fr) auto auto; min-height: clamp(138px,24dvh,185px); }
 }
+
+.app-mode-card canvas { width: min(100%,390px); }
