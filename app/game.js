@@ -19,11 +19,10 @@
   let baskets=[{id:1,x:480,y:485,w:96,toolId:'spatula',isBot:false,vx:0,catches:[],shake:0,flash:0}];
   let items=[], particles=[], splats=[], ghosts=[], labels=[], relayArc=null;
   let spawnTimer=.55, comboTime=0, pointer=null, dragging=false, lastHUD='', bumpCooldown=0, spawnSeq=0;
-  let W=960, H=600, keyboard=new Set(), bgImg=null, sprites={};
+  let W=960, H=600, keyboard=new Set(), sprites={};
   let profile=E.load(), avatars=A.loadAvatars(), roundId='', dogPlan=null, dogSpawned=false;
   let overlayPaused=false, changeScene=null, lastCountdownKey='', currentRoundSavedId='';
   let dialogCloseStamp=0, manualSceneOverride=read('crunch-manual-scene')==='true', celebratedPromotion=false, confirmCareerReset=false;
-  const sceneImgCache={};
 
   const pad=n=>String(Math.max(0,Math.floor(n))).padStart(3,'0');
   function read(key){try{return CrunchAppStorage.getItem(key);}catch{return null;}}
@@ -265,22 +264,8 @@
   }
 
   function applySceneNow(){
-    const asset=currentSceneAsset();
     const pf=$('playfield');
-    if(pf)pf.style.backgroundImage=`url("${asset}")`;
-    if(sceneImgCache[asset]&&sceneImgCache[asset].complete&&sceneImgCache[asset].naturalWidth>0){
-      bgImg=sceneImgCache[asset];
-      return;
-    }
-    const im=new Image();
-    im.onload=()=>{
-      sceneImgCache[asset]=im;
-      if(currentSceneAsset()===asset)bgImg=im;
-    };
-    im.onerror=()=>{
-      if(currentSceneAsset()===asset)bgImg=null;
-    };
-    im.src=asset;
+    if(pf)pf.style.backgroundImage=`url("${currentSceneAsset()}")`;
   }
   changeScene=applySceneNow;
 
@@ -1978,11 +1963,8 @@
         if($('avatar-dialog')?.open&&!reducedMotion)renderStudioPreview();
         if(mode==='playing')advance(dt,clockDt);
 
-        // Transparent clear first so CSS background-image ALWAYS shows even before Image decode completes!
+        // Keep the canvas transparent so the CSS scene can preserve its aspect ratio.
         p.clear();
-        if(bgImg&&bgImg.complete&&bgImg.naturalWidth>0){
-          p.drawingContext.drawImage(bgImg,0,0,W,H);
-        }
         p.noStroke();
         p.fill(255,state.feverRemaining>0?238:249,state.feverRemaining>0?180:227,mode==='menu'?8:state.feverRemaining>0?40:18);
         p.rect(0,0,W,H);
