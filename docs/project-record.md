@@ -123,6 +123,10 @@ Crystal completed the response to the 26 November feedback and published the sta
 
 The App Edition's mode cards show short gameplay animations. Career previews equipment progression, Solo Classic shows a catcher collecting a golden hash brown and avoiding a burnt one, Versus shows basket collisions, and Co-op shows alternating catches. The App also respects the device's reduced-motion preference.
 
+### 2026-11-30 — Static App mode covers
+
+After reviewing the animated previews, the team approved four static pixel-art covers. Career shows three work uniforms, Solo Classic shows the red-neckerchief mascot raising a spatula, and both multiplayer covers show two characters with distinct competitive and cooperative poses.
+
 ## Feedback and open issues
 
 The initial entries were compiled on 2026-11-16 from supplied conversation screenshots. Later entries reflect additional feedback reported by the team. These are retrospective informal records, not controlled usability sessions. Private screenshots, names and chat handles of external contacts are omitted. Participant totals are not inferred from message counts; the same external contact may appear on multiple dates. Devices, browsers and exact build identifiers were not supplied.

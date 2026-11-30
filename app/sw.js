@@ -1,11 +1,12 @@
-const cacheName = 'hash-brown-standalone-app-20261130-v5';
+const cacheName = 'hash-brown-standalone-app-20261130-v6';
 const shell = './index.html';
 const files = [
-  shell, './app-storage.js', './app.css?v=jamboree2', './app.js?v=diner2', './manifest.webmanifest', './mode-previews.js?v=jamboree2', './music.js?v=jamboree2', './music.css?v=jamboree2',
+  shell, './app-storage.js', './app.css?v=covers1', './app.js?v=diner2', './manifest.webmanifest', './music.js?v=jamboree2', './music.css?v=jamboree2',
   './style.css', './shop.css', './arcade.css?v=header118',
   './chinese-type.css?v=display-actions', './i18n.js?v=italiano1',
   './game-core.js', './economy.js', './arcade.js', './game.js?v=diner2', './shop.js',
-  ...['app-192.png', 'app-512.png', 'p5.min.js', 'pixel.ttf', 'fusion-hans.woff2', 'fusion-hant.woff2', 'favicon.svg',
+  ...['cover-career.jpg', 'cover-solo.jpg', 'cover-versus.jpg', 'cover-coop.jpg',
+    'app-192.png', 'app-512.png', 'p5.min.js', 'pixel.ttf', 'fusion-hans.woff2', 'fusion-hant.woff2', 'favicon.svg',
     'hash-brown-jamboree.mp3', 'diner.png', 'midnight-diner.png', 'strawberry-diner.png',
     'scene-street.png', 'scene-wallace.png', 'scene-burgerking.png',
     'scene-mcd.png', 'scene-kfc.png', 'scene-bluefrog.png'].map(name => './assets/' + name)

@@ -14,7 +14,7 @@ The installed game launches from its own icon. The game requests fullscreen at t
 
 ## Music and mode previews
 
-*Hash Brown Jamboree*, generated with Suno by Yueru (Crystal) Chen, loops after a player interaction. Use Settings → Music to control the track independently of sound effects. Each mode card previews the gameplay using animated sprites. Players with reduced motion enabled see a still frame.
+*Hash Brown Jamboree*, generated with Suno by Yueru (Crystal) Chen, loops after a player interaction. Use Settings → Music to control the track independently of sound effects. The mode cards use static pixel-art covers for Career progression, Solo Classic, Versus and Co-op.
 
 ## Included files
 
