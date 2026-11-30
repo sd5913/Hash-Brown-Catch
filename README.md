@@ -8,6 +8,10 @@ A pixel-art breakfast arcade: catch golden hash browns, dodge burnt bites and bo
 
 **[PROJECT RECORD](docs/project-record.md)** · [Team board](https://github.com/orgs/sd5913/projects/6)
 
+## Version update · 30 November 2026
+
+**Arcade App Edition.** Following player feedback on 26 November, Yueru (Crystal) Chen built and published a standalone installable edition that launches from its own icon and requests fullscreen at the start of a round on supported devices. It adds a dedicated lobby, mode selection, separate local saves and four unlockable skins. [App guide](app/README.md) · [Development timeline](docs/project-record.md#development-timeline)
+
 ## The game
 
 Six-stage Career, solo and same-screen VS/co-op, adjustable arcade difficulty, permanent local coins, a full cosmetic shop, pixel avatars and a local Hall of Fame. Switch among English, Simplified Chinese, Traditional Chinese and Italian using the language button in the header or a dialog.
@@ -17,7 +21,7 @@ Six-stage Career, solo and same-screen VS/co-op, adjustable arcade difficulty, p
 - Two-player: P1 uses A/D; P2 uses arrows or mouse. VS includes basket bumps; alternating co-op catches earn +5 relay score.
 - Saves and rankings stay in the current browser. House targets are demo benchmarks.
 
-Current release: **19 November 2026**. Imported from the supplied complete build, originally packaged under a 3 December review folder. The release date does not change Git commit history.
+Web version release: **19 November 2026**. Imported from the supplied complete build, originally packaged under a 3 December review folder. The release date does not change Git commit history.
 
 - Career: Street Stall → Wallace → Burger King → McD → KFC → Blue Frog, with promotion targets, wage multipliers, bonuses and unlockable backgrounds.
 - Upgrade catcher width, an automatic second catcher, magnet strength and chef skills using earned coins.
