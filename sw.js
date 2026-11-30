@@ -1,4 +1,4 @@
-const cacheName = 'hash-brown-standalone-app-20261130-v1';
+const cacheName = 'hash-brown-standalone-app-20261130-v2';
 const shell = './index.html';
 const files = [
   shell, './app-storage.js', './app.css', './app.js', './manifest.webmanifest',

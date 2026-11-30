@@ -2,7 +2,7 @@
 
 **[Play and install](https://sd5913.github.io/Hash-Brown-Catch/app/)**
 
-From the lobby choose **Play**, pick one of four modes, and select **Start game**. The lobby also opens the Shop, Avatar Studio, on-device Leaderboard, and Settings. In Settings you can switch between English, Simplified Chinese, Traditional Chinese, and Italian.
+From the lobby choose **Play**, pick one of four illustrated mode cards, review its one-time guide, and select **Start game**. Career opens its own stage and gear setup after selection. The lobby also opens the Shop, Avatar Studio, on-device Leaderboard, and Settings. In Settings you can switch between English, Simplified Chinese, Traditional Chinese, and Italian.
 
 | Device | Installation |
 | --- | --- |

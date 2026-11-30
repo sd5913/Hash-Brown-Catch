@@ -256,6 +256,10 @@
       careerSpec=A.careerRuntimeSpec(career);
       return careerSpec.asset;
     }
+    if(!manualSceneOverride && profile.equipped.scene==='classic'){
+      if(playMode==='2p-vs')return 'assets/midnight-diner.png';
+      if(playMode==='2p-coop')return 'assets/strawberry-diner.png';
+    }
     const entry=E.CATALOG.find(a=>a.id===profile.equipped.scene)||E.CATALOG[0];
     return entry?.asset||'assets/diner.png';
   }
