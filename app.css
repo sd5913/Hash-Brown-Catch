@@ -16,6 +16,9 @@ html[data-arcade-app] {
   z-index: -1;
   background: var(--app-scene) center / cover no-repeat;
 }
+[data-arcade-app="select"] body::before {
+  background-image: linear-gradient(#00000059,#00000059), var(--app-scene);
+}
 [data-arcade-app] .site-header,
 [data-arcade-app] .intro,
 [data-arcade-app] .stage-note,
