@@ -8,6 +8,8 @@ Four game modes · Four languages · Web, PWA & Android test build
 
 **[Play Now](https://sd5913.github.io/Hash-Brown-Catch/play/)** · **[Latest Release & Downloads](https://github.com/sd5913/Hash-Brown-Catch/releases/latest)**
 
+**[Project Record](https://github.com/sd5913/Hash-Brown-Catch/blob/main/docs/project-record.md)** · **[Team Board](https://github.com/orgs/sd5913/projects/6)**
+
 ---
 
 ## Play & Download
@@ -56,19 +58,59 @@ Move with mouse/touch, arrow keys or A/D. Press Space/P to pause, Esc to exit or
 
 ### Web Version
 
-| Web Homepage | Same-Screen Versus |
-| :---: | :---: |
-| ![Web homepage with Blue Frog Bistro and Career progression](docs/images/web-homepage.png) | ![Two-player Versus match](docs/images/web-multiplayer.jpg) |
-| **Pixel Potato Avatar Studio** | **Upgrade Lab** |
-| ![Pixel avatar editor](docs/images/web-avatar.jpg) | ![Equipment and skill upgrades](docs/images/web-upgrades.jpg) |
+#### Web Homepage
 
-### App Edition
+![Web Version homepage showing the Blue Frog Bistro Career stage, game controls, and six-stage progression](docs/images/web-homepage.png)
 
-| Diner Lobby | Four Game Modes |
-| :---: | :---: |
-| ![App lobby](docs/images/app-lobby.jpg) | ![Career, Solo Classic, Versus and Co-op selection](docs/images/app-mode-selection.jpg) |
-| **Fullscreen Gameplay** | **Sound Settings** |
-| ![Solo Classic gameplay](docs/images/app-gameplay.jpg) | ![Independent music and effects settings](docs/images/app-settings.jpg) |
+_The web homepage shows the Blue Frog Bistro stage alongside the six-kitchen Career ladder._
+
+#### Same-Screen Versus
+
+![Versus match with two players, separate baskets and scores](docs/images/web-multiplayer.jpg)
+
+_Two players share the playfield and compete with separate baskets and scores._
+
+#### Pixel Potato Avatar Studio
+
+![Avatar Studio with a pixel character preview and palette controls](docs/images/web-avatar.jpg)
+
+_Preview a custom potato avatar and adjust its palette before saving it._
+
+#### Upgrade Lab
+
+![Upgrade Lab showing catcher, auto-bot, magnet and chef skill upgrades](docs/images/web-upgrades.jpg)
+
+_Spend coins on a wider catcher, an auto-bot, a magnet, or chef skills._
+
+---
+
+### App Edition screenshots
+
+#### Diner Lobby
+
+![App lobby with Play, Shop, Avatar, Leaderboard and Settings](docs/images/app-lobby.jpg)
+
+_Start a round or open the Shop, Avatar Studio, Leaderboard, and Settings from the lobby._
+
+#### Four Game Modes
+
+![Illustrated mode cards for Career, Solo Classic, Versus and Co-op](docs/images/app-mode-selection.jpg)
+
+_Choose from illustrated cards for Career, Solo Classic, Versus, and Co-op._
+
+#### Solo Classic in Fullscreen
+
+![Fullscreen Solo Classic with falling hash browns and a catching basket](docs/images/app-gameplay.jpg)
+
+_Catch falling hash browns and dodge hazards while tracking score, coins, and time._
+
+#### Sound Settings
+
+![App Settings with the Sound settings group expanded to show music and sound effects](docs/images/app-settings.jpg)
+
+_Open Sound Settings to control background music and game sound effects independently._
+
+[Browse historical screenshots in the project record](docs/project-record.md#historical-screenshots)
 
 ---
 
