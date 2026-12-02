@@ -1,5 +1,5 @@
 # Project record
-Updated: 2026-12-02 · [Play the web version](https://sd5913.github.io/Hash-Brown-Catch/game/) · [Play the App Edition](https://sd5913.github.io/Hash-Brown-Catch/app/) · [Team board](https://github.com/orgs/sd5913/projects/6)
+Updated: 2026-12-03 (HKT) · [Play the web version](https://sd5913.github.io/Hash-Brown-Catch/game/) · [Play the App Edition](https://sd5913.github.io/Hash-Brown-Catch/app/) · [Team board](https://github.com/orgs/sd5913/projects/6)
 
 This page brings together the team's development history, responsibilities, design decisions, feedback and next steps. Dates refer to actual discussions where available; review targets and source-import dates are separate.
 
@@ -16,6 +16,8 @@ English, Simplified Chinese, Traditional Chinese and Italian are available durin
 The shop renderer applies a manual scene immediately and remembers that choice across reloads. Selecting or advancing to another Career stage restores the stage setting. Automated checks cover the source logic; a visual browser retest of purchase, equip and reload remains to be recorded.
 
 On 2026-11-30, Yueru (Crystal) Chen completed and published the standalone Arcade App Edition in response to the 26 November mobile play feedback. Players can launch it from an installed icon, enter a dedicated lobby, choose one of four modes, and start a round. The app requests fullscreen at the start of a round on supported devices and otherwise fills the available viewport. It has its own local saves and adds four unlockable skins: Matcha Crunch, Berry Swirl, Cocoa Drizzle and Ube Frost. [Play the App Edition](https://sd5913.github.io/Hash-Brown-Catch/app/) · [Download the App Edition (ZIP)](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip)
+
+On 2026-12-03 (HKT), the first official tagged release, [v1.0.0](https://github.com/sd5913/Hash-Brown-Catch/releases/tag/v1.0.0), was published with a standalone App ZIP and debug-signed Android test APK. The release source snapshot is `e81548b`. Subsequent launcher and documentation updates are recorded separately on `main`.
 
 ### Release and iteration labels
 
@@ -130,6 +132,13 @@ After reviewing the animated previews, the team approved four static pixel-art c
 ### 2026-12-02 — Unified audio controls and Android test build
 
 The Web Version and App Edition now open one in-game speaker menu with independent background music and game sound effects controls. The App lobby groups the same settings under Sound Settings. The downloadable ZIP and updated Android test APK include the App changes. [Android release](https://github.com/sd5913/Hash-Brown-Catch/releases/tag/android-test-audio-controls)
+
+### 2026-12-03 — v1.0.0 official release and post-release maintenance (HKT)
+
+- Published the first official project release at 00:12 HKT, including Web and App entry points, an App Edition ZIP, and an Android test APK. The tagged source snapshot is `e81548b`.
+- After publication, updated the local Python launcher to serve both editions and open the [edition selection page](https://sd5913.github.io/Hash-Brown-Catch/play/). Updated the README with startup instructions, release badges and download links.
+- The App source files and asset directory hashes match between `main/app/` and `arcade-download`, except for the edition-specific README. The published APK digest matches the latest Android test release. The uploaded ZIP has not been independently unpacked and compared.
+- The original v1.0.0 tag remains unchanged. Native Mac/Windows startup and full browser/device retesting are not claimed as completed.
 
 ## Feedback and open issues
 
