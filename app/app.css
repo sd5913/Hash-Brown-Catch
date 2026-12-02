@@ -114,7 +114,7 @@ html[data-arcade-app] {
   gap: 8px;
   margin-top: clamp(2px,1.6vw,14px);
 }
-.app-dock button,.app-back,.app-settings-list button {
+.app-dock button,.app-back,.app-settings-list button,.app-audio-group summary {
   background: var(--cream);
   border: 2px solid var(--line);
   color: var(--ink);
@@ -131,7 +131,7 @@ html[data-arcade-app] {
   box-shadow: 0 3px #60311b65;
 }
 .app-dock i { margin-right: 5px; color: var(--red); font-style: normal; }
-.app-dock button:hover,.app-back:hover,.app-settings-list button:hover { background: var(--gold); }
+.app-dock button:hover,.app-back:hover,.app-settings-list button:hover,.app-audio-group summary:hover { background: var(--gold); }
 #app-mode-bar { display: flex; align-items: center; gap: 16px; margin: 0 0 18px; }
 #app-mode-bar h1 {
   margin: 0;
@@ -195,6 +195,9 @@ html[data-arcade-app] {
 #app-guide p { font-size: 15px; color: var(--ink); line-height: 1.55; }
 #app-guide form { margin-top: 20px; }
 .app-settings-list { display: grid; gap: 10px; }
+.app-audio-group summary { cursor: pointer; }
+.app-audio-group > div { display: grid; gap: 6px; margin: 9px 0 3px; padding-inline-start: 12px; }
+
 .app-settings-list [aria-pressed]::after { content: '○'; float: right; }
 .app-settings-list [aria-pressed="true"]::after { content: '●'; color: #426535; }
 [data-arcade-app="game"] main { width: 100%; max-width: none; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }

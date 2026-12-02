@@ -6,7 +6,7 @@ Catch golden hash browns, dodge burnt bites and chili bombs, and climb six kitch
 
 [English](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=en) · [简体中文](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=zh) · [繁體中文](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=zh-HK) · [Italiano](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=it)
 
-[Install from a browser](app/README.md#install-from-your-browser) · [App files (ZIP)](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip) · [Android test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/android-test-v1.0.0/Hash-Brown-Catch-test.apk)
+[Install from a browser](app/README.md#install-from-your-browser) · [App files (ZIP)](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip) · [Earlier Android test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/android-test-v1.0.0/Hash-Brown-Catch-test.apk)
 
 [Project record](docs/project-record.md) · [Team board](https://github.com/orgs/sd5913/projects/6)
 
@@ -14,49 +14,19 @@ Catch golden hash browns, dodge burnt bites and chili bombs, and climb six kitch
 
 ### Web Version
 
-![Browser game with a Career shift, score and time displays, and the mode selector alongside](docs/images/web-career.jpg)
-
-*Career starts at the Street Stall. The game and mode selector share the browser page.*
-
-<details>
-<summary>More Web Version screenshots · Versus, Avatar Studio and Upgrade Lab</summary>
-
-![Two players use separate catching baskets on the same screen](docs/images/web-multiplayer.jpg)
-
-*Same-screen Versus with separate baskets and scores.*
-
-![Pixel Potato Avatar Studio with a character preview and palette controls](docs/images/web-avatar.jpg)
-
-*Customize a character in the Pixel Potato Avatar Studio.*
-
-![Upgrade Lab showing catcher, auto-bot, magnet and chef skills](docs/images/web-upgrades.jpg)
-
-*Spend coins on gear and automation in the Upgrade Lab.*
-
-</details>
+| Career in fullscreen | Same-screen Versus |
+| --- | --- |
+| ![Full Street Stall Career playfield with falling hash browns, score, timer and catching tool](docs/images/web-career.jpg) | ![Versus match with two players, separate baskets and scores](docs/images/web-multiplayer.jpg) |
+| **Pixel Potato Avatar Studio** | **Upgrade Lab** |
+| ![Avatar Studio with a pixel character preview and palette controls](docs/images/web-avatar.jpg) | ![Upgrade Lab showing catcher, auto-bot, magnet and chef skill upgrades](docs/images/web-upgrades.jpg) |
 
 ### App Edition screenshots
 
-![App lobby with Play, Shop, Avatar, Leaderboard and Settings](docs/images/app-lobby.jpg)
-
-*The App Edition opens in a dedicated diner lobby.*
-
-<details>
-<summary>More App Edition screenshots · Four modes, fullscreen play and settings</summary>
-
-![Illustrated mode cards for Career, Solo Classic, Versus and Co-op](docs/images/app-mode-selection.jpg)
-
-*Choose from four illustrated mode cards.*
-
-![Fullscreen Solo Classic round with falling hash browns and a catching basket](docs/images/app-gameplay.jpg)
-
-*Play Solo Classic in fullscreen on supported devices.*
-
-![App settings with language, music, sound, fullscreen and install options](docs/images/app-settings.jpg)
-
-*Change language and audio, set fullscreen preferences, or install the App Edition.*
-
-</details>
+| Diner lobby | Four game modes |
+| --- | --- |
+| ![App lobby with Play, Shop, Avatar, Leaderboard and Settings](docs/images/app-lobby.jpg) | ![Illustrated mode cards for Career, Solo Classic, Versus and Co-op](docs/images/app-mode-selection.jpg) |
+| **Solo Classic in fullscreen** | **Settings and audio** |
+| ![Fullscreen Solo Classic with falling hash browns and a catching basket](docs/images/app-gameplay.jpg) | ![App Settings with the Sound settings group expanded to show music and sound effects](docs/images/app-settings.jpg) |
 
 [Browse historical screenshots in the project record](docs/project-record.md#historical-screenshots)
 
@@ -66,7 +36,7 @@ Catch golden hash browns, dodge burnt bites and chili bombs, and climb six kitch
 
 **Music and mode previews.** Both editions now play *Hash Brown Jamboree*, generated with Suno. Music starts after a player interaction. In both editions, the in-game speaker menu lets players toggle background music and sound effects separately. The App Edition's mode cards use four static pixel-art covers to illustrate Career progression, Solo Classic, Versus and Co-op.
 
-**Install the PWA** from the browser using the [installation guide](app/README.md#install-from-your-browser). The ZIP contains the standalone web app files for local play. The Android test APK is available from GitHub Releases. Google Play and App Store builds are not currently published.
+**Install the PWA** from the browser using the [installation guide](app/README.md#install-from-your-browser). The ZIP contains the standalone web app files for local play. The Android test APK on GitHub Releases is an earlier build. Use the online App Edition or the ZIP for the current sound controls. Google Play and App Store builds are not currently published.
 
 ## The game
 

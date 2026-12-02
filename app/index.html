@@ -24,8 +24,8 @@
 <link rel="stylesheet" href="chinese-type.css?v=display-actions"/>
 <link rel="apple-touch-icon" href="assets/app-192.png"/>
 <meta name="apple-mobile-web-app-capable" content="yes"/>
-<link rel="stylesheet" href="app.css?v=touch-scale1"/>
-<script defer src="app.js?v=diner2"></script>
+<link rel="stylesheet" href="app.css?v=audio-menu1"/>
+<script defer src="app.js?v=audio-menu1"></script>
 <link rel="stylesheet" href="music.css?v=jamboree2"/>
 <script defer src="music.js?v=jamboree2"></script>
 <style>
@@ -361,8 +361,13 @@
     <button type="button" id="app-close-settings" class="dialog-close icon-button" data-app-aria="close" aria-label="Close">×</button>
     <h2 id="app-settings-title" data-app="settings">Settings</h2>
     <div class="app-settings-list">
-      <button type="button"  data-user-text data-music-toggle aria-pressed="true"><span aria-hidden="true">♫</span> <span data-music-label>Music</span></button>
-      <button type="button" id="app-sound" data-app="sound" aria-pressed="true">Sound</button>
+      <details class="app-audio-group">
+        <summary data-app="audioSettings">Sound settings</summary>
+        <div>
+          <button type="button" data-user-text data-music-toggle aria-pressed="true"><span data-music-label>Music</span></button>
+          <button type="button" id="app-sound" data-app="sound" aria-pressed="true">Game sound effects</button>
+        </div>
+      </details>
       <button type="button" id="app-fullscreen" data-app="fullscreen" aria-pressed="false">Fullscreen</button>
       <button type="button" id="app-install" data-app="install">Install game</button>
       <button type="button" id="app-help" data-app="help">How to play</button>
