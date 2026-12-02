@@ -25,7 +25,7 @@ Six-stage Career, solo and same-screen VS/co-op, adjustable arcade difficulty, p
 - Shop selections apply immediately. Manual backgrounds survive reload until a Career stage change restores the stage backdrop.
 - Existing Stage 03 wallet, avatars and local scores migrate when a new-version save does not yet exist. Career upgrades start separately.
 
-[Player guide](https://sd5913.github.io/Hash-Brown-Catch/game/delivery.html). [Automated logic and localization checks](docs/tests/) are available; full browser/device retesting remains outstanding.
+[Player guide](https://sd5913.github.io/Hash-Brown-Catch/game/delivery.html). [Automated logic and localization checks](docs/tests/).
 
 ## Screenshots
 
@@ -54,6 +54,8 @@ _Preview a custom potato avatar and adjust its palette before saving it._
 ![Upgrade Lab showing catcher, auto-bot, magnet and chef skill upgrades](docs/images/web-upgrades.jpg)
 
 _Spend coins on a wider catcher, an auto-bot, a magnet, or chef skills._
+
+---
 
 ### App Edition screenshots
 
