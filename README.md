@@ -2,21 +2,19 @@
 
 Catch golden hash browns, dodge burnt bites and chili bombs, and climb six kitchens in a pixel-art breakfast arcade.
 
-**[Play the Web Version](https://sd5913.github.io/Hash-Brown-Catch/game/)** · **[Play the App Edition](https://sd5913.github.io/Hash-Brown-Catch/app/)**
+**[🌍 Play the Web Version](https://sd5913.github.io/Hash-Brown-Catch/game/)** · **[🎮 Play the App Edition Online](https://sd5913.github.io/Hash-Brown-Catch/app/)** (English, 简体中文, 繁體中文, Italiano)
 
-[English](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=en) · [简体中文](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=zh) · [繁體中文](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=zh-HK) · [Italiano](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=it)
+**[📁 Download the App Edition Files (ZIP)](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip)** · **[⬇️ Download Android Test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/android-test-audio-controls/Hash-Brown-Catch-test.apk)** · [Install from a browser](app/README.md#install-from-your-browser)
 
-[Install from a browser](app/README.md#install-from-your-browser) · [App files (ZIP)](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip) · [Download Android test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/android-test-audio-controls/Hash-Brown-Catch-test.apk)
-
-[Project record](docs/project-record.md) · [Team board](https://github.com/orgs/sd5913/projects/6)
+**[PROJECT RECORD](docs/project-record.md)** · **[Team board](https://github.com/orgs/sd5913/projects/6)**
 
 ## Screenshots
 
 ### Web Version
 
-| Career in fullscreen | Same-screen Versus |
+| Web Version homepage | Same-screen Versus |
 | --- | --- |
-| ![Full Street Stall Career playfield with falling hash browns, score, timer and catching tool](docs/images/web-career.jpg) | ![Versus match with two players, separate baskets and scores](docs/images/web-multiplayer.jpg) |
+| ![Web Version homepage showing the Blue Frog Bistro Career stage, game controls, and six-stage progression](docs/images/web-homepage.png) | ![Versus match with two players, separate baskets and scores](docs/images/web-multiplayer.jpg) |
 | **Pixel Potato Avatar Studio** | **Upgrade Lab** |
 | ![Avatar Studio with a pixel character preview and palette controls](docs/images/web-avatar.jpg) | ![Upgrade Lab showing catcher, auto-bot, magnet and chef skill upgrades](docs/images/web-upgrades.jpg) |
 
