@@ -8,7 +8,24 @@ Catch golden hash browns, dodge burnt bites and chili bombs, and climb six kitch
 
 **[Project Record](docs/project-record.md)** · **[Team Board](https://github.com/orgs/sd5913/projects/6)**
 
-[Web Screenshots](#web-version) · [App Screenshots](#app-edition-screenshots) · [How to Play](#the-game) · [Run Locally](#run-locally)
+[How to Play](#the-game) · [Web Screenshots](#web-version) · [App Screenshots](#app-edition-screenshots) · [Version Updates](#version-updates) · [Run Locally](#run-locally)
+
+## The game
+
+Six-stage Career, solo and same-screen VS/co-op, adjustable arcade difficulty, permanent local coins, a full cosmetic shop, pixel avatars and a local Hall of Fame. Switch among English, Simplified Chinese, Traditional Chinese and Italian using the language button in the header or a dialog.
+
+- Move with mouse/touch, arrows or A/D. Space/P pauses; ESC exits; R replays from results.
+- Golden catch: +10 score and +2 coins. Miss: -2; burnt catch: -10; bomb: -20. Score never drops below zero.
+- Two-player: P1 uses A/D; P2 uses arrows or mouse. VS includes basket bumps; alternating co-op catches earn +5 relay score.
+- Saves and rankings stay in the current browser. House targets are demo benchmarks.
+
+- Career: Street Stall → Wallace → Burger King → McD → KFC → Blue Frog, with promotion targets, wage multipliers, bonuses and unlockable backgrounds.
+- Upgrade catcher width, an automatic second catcher, magnet strength and chef skills using earned coins.
+- Clocks add 5 seconds (15 extra maximum per round) and trigger golden-only Fever; coffee slows drops; cola provides a shield. The rare Spud Imp doubles round coins.
+- Shop selections apply immediately. Manual backgrounds survive reload until a Career stage change restores the stage backdrop.
+- Existing Stage 03 wallet, avatars and local scores migrate when a new-version save does not yet exist. Career upgrades start separately.
+
+[Player guide](https://sd5913.github.io/Hash-Brown-Catch/game/delivery.html). [Automated logic and localization checks](docs/tests/) are available; full browser/device retesting remains outstanding.
 
 ## Screenshots
 
@@ -75,23 +92,6 @@ _Open Sound Settings to control background music and game sound effects independ
 **2 December 2026 · Audio controls and Android update.** Both editions now use a single in-game speaker menu with independent music and effects toggles. The [updated Android test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/android-test-audio-controls/Hash-Brown-Catch-test.apk) includes the App audio controls.
 
 **Install the PWA** from the browser using the [installation guide](app/README.md#install-from-your-browser). The ZIP contains the standalone web app files for local play. The Android test APK is debug-signed for direct installation. Google Play and App Store builds are not currently published.
-
-## The game
-
-Six-stage Career, solo and same-screen VS/co-op, adjustable arcade difficulty, permanent local coins, a full cosmetic shop, pixel avatars and a local Hall of Fame. Switch among English, Simplified Chinese, Traditional Chinese and Italian using the language button in the header or a dialog.
-
-- Move with mouse/touch, arrows or A/D. Space/P pauses; ESC exits; R replays from results.
-- Golden catch: +10 score and +2 coins. Miss: -2; burnt catch: -10; bomb: -20. Score never drops below zero.
-- Two-player: P1 uses A/D; P2 uses arrows or mouse. VS includes basket bumps; alternating co-op catches earn +5 relay score.
-- Saves and rankings stay in the current browser. House targets are demo benchmarks.
-
-- Career: Street Stall → Wallace → Burger King → McD → KFC → Blue Frog, with promotion targets, wage multipliers, bonuses and unlockable backgrounds.
-- Upgrade catcher width, an automatic second catcher, magnet strength and chef skills using earned coins.
-- Clocks add 5 seconds (15 extra maximum per round) and trigger golden-only Fever; coffee slows drops; cola provides a shield. The rare Spud Imp doubles round coins.
-- Shop selections apply immediately. Manual backgrounds survive reload until a Career stage change restores the stage backdrop.
-- Existing Stage 03 wallet, avatars and local scores migrate when a new-version save does not yet exist. Career upgrades start separately.
-
-[Player guide](https://sd5913.github.io/Hash-Brown-Catch/game/delivery.html). [Automated logic and localization checks](docs/tests/) are available; full browser/device retesting remains outstanding.
 
 ## Team and development
 
