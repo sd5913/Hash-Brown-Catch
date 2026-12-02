@@ -1,7 +1,7 @@
-const cacheName = 'hash-brown-standalone-app-20261130-v10';
+const cacheName = 'hash-brown-standalone-app-20261130-v12';
 const shell = './index.html';
 const files = [
-  shell, './app-storage.js', './app.css?v=touch-scale1', './app.js?v=diner2', './manifest.webmanifest', './music.js?v=jamboree2', './music.css?v=jamboree2',
+  shell, './app-storage.js', './app.css?v=audio-menu1', './app.js?v=audio-menu1', './manifest.webmanifest', './music.js?v=jamboree2', './music.css?v=jamboree2',
   './style.css', './shop.css', './arcade.css?v=header118',
   './chinese-type.css?v=display-actions', './i18n.js?v=italiano1',
   './game-core.js', './economy.js', './arcade.js', './game.js?v=touch-scale1', './shop.js',
