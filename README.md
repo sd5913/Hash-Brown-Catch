@@ -35,7 +35,7 @@ The Android APK is debug-signed for direct playtesting; Google Play and App Stor
 
 Move with mouse/touch, arrow keys or A/D. Press Space/P to pause, Esc to exit or R to replay. In two-player modes, P1 uses A/D and P2 uses arrows or mouse.
 
-[Full player guide](https://sd5913.github.io/Hash-Brown-Catch/game/delivery.html)
+[<img src="docs/images/items/nav-guide.svg" width="20" height="20" alt="" /> Full player guide](https://sd5913.github.io/Hash-Brown-Catch/game/delivery.html)
 
 ### Detailed game rules and progression
 
