@@ -41,14 +41,14 @@ Move with mouse/touch, arrow keys or A/D. Press Space/P to pause, Esc to exit or
 
 | Feature | Rules and details |
 | --- | --- |
-| Scoring | Golden catch: +10 score and +2 coins. Miss: −2 score; burnt catch: −10; bomb: −20. Score never drops below zero. |
-| Multiplayer | Versus includes basket bumps. Alternating Co-op catches earn +5 relay score. |
-| Career progression | Street Stall → Wallace → Burger King → McD → KFC → Blue Frog. Promotion targets, wage multipliers, bonuses and unlockable backgrounds. |
-| Equipment & skills | Spend earned coins on catcher width, an automatic second catcher, magnet strength and chef skills. |
-| Power-ups & special events | Clocks add 5 seconds (maximum 15 extra seconds per round) and trigger golden-only Fever. Coffee slows drops; cola provides a shield. The rare Spud Imp doubles round coins. |
-| Shop & customisation | Shop selections apply immediately. Manual backgrounds persist after reload until a Career stage change restores the stage backdrop. |
-| Saves & rankings | Progress and rankings stay in the current browser. House targets are demo benchmarks. |
-| Save migration | Existing Stage 03 wallet, avatars and local scores migrate if a new-version save does not yet exist. Career upgrades start separately. |
+| **Scoring** | <img src="docs/images/items/golden.svg" width="26" height="26" alt="" /> **Golden catch:** +10 score and +2 coins.<br>Miss: −2 score.<br><img src="docs/images/items/burnt.svg" width="26" height="26" alt="" /> **Burnt catch:** −10 score.<br><img src="docs/images/items/bomb.svg" width="26" height="26" alt="" /> **Bomb:** −20 score.<br>Score never drops below zero. |
+| **Multiplayer** | Versus includes basket bumps. Alternating Co-op catches earn +5 relay score. |
+| **Career progression** | Street Stall → Wallace → Burger King → McD → KFC → Blue Frog. Promotion targets, wage multipliers, bonuses and unlockable backgrounds. |
+| **Equipment & skills** | Spend earned coins on catcher width, an automatic second catcher, magnet strength and chef skills. |
+| **Power-ups & special events** | <img src="docs/images/items/clock.svg" width="26" height="26" alt="" /> **Clock:** +5 seconds (maximum 15 extra seconds per round) and triggers golden-only Fever.<br><img src="docs/images/items/coffee.svg" width="26" height="26" alt="" /> **Coffee:** Slows drops.<br><img src="docs/images/items/cola.svg" width="26" height="26" alt="" /> **Cola:** Provides a shield.<br><img src="docs/images/items/spud-imp.svg" width="26" height="26" alt="" /> **Spud Imp:** Rare event that doubles round coins. |
+| **Shop & customisation** | Shop selections apply immediately. Manual backgrounds persist after reload until a Career stage change restores the stage backdrop. |
+| **Saves & rankings** | Progress and rankings stay in the current browser. House targets are demo benchmarks. |
+| **Save migration** | Existing Stage 03 wallet, avatars and local scores migrate if a new-version save does not yet exist. Career upgrades start separately. |
 
 ---
 
