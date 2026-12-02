@@ -37,6 +37,18 @@ Web version release: **19 November 2026**. Imported from the supplied complete b
 
 [Player guide](https://sd5913.github.io/Hash-Brown-Catch/game/delivery.html). Automated logic and localization checks are recorded below; full browser/device retesting remains outstanding.
 
+## App Edition screenshots
+
+Captured from the playable [App Edition](https://sd5913.github.io/Hash-Brown-Catch/app/).
+
+| App lobby | Mode selection |
+| --- | --- |
+| ![Pixel-art diner lobby with Play, Shop, Avatar, Leaderboard and Settings buttons](docs/images/app-lobby.jpg) | ![Four illustrated cards for Career, Solo Classic, Versus and Co-op](docs/images/app-mode-selection.jpg) |
+
+![Solo Classic round with falling hash browns, a chili bomb, a clock and a catching basket](docs/images/app-gameplay.jpg)
+
+*Solo Classic in fullscreen, with the score, coins and time remaining along the top.*
+
 ## Screenshots
 
 The first three images show the earlier prototype captured on 16 November 2026. The later team-supplied images illustrate ranking, Career and scene customization; they are retained as development evidence.
