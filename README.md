@@ -1,20 +1,70 @@
 # Hash Brown Catch — Crunch Club
 
-A pixel-art breakfast arcade: catch golden hash browns, dodge burnt bites and bombs, and customize your potato.
+Catch golden hash browns, dodge burnt bites and chili bombs, and climb six kitchens in a pixel-art breakfast arcade.
 
-**[🌍 Play the Web Version](https://sd5913.github.io/Hash-Brown-Catch/game/)** · [English](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=en) · [Simplified Chinese](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=zh) · [Traditional Chinese](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=zh-HK) · [Italian](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=it)
+**[Play the Web Version](https://sd5913.github.io/Hash-Brown-Catch/game/)** · **[Play the App Edition](https://sd5913.github.io/Hash-Brown-Catch/app/)**
 
-**[🎮 Play the App Edition Online](https://sd5913.github.io/Hash-Brown-Catch/app/)**
+[English](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=en) · [简体中文](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=zh) · [繁體中文](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=zh-HK) · [Italiano](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=it)
 
-**[📁 Download the App Edition Files (ZIP)](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip)** · **[⬇️ Download Android Test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/android-test-v1.0.0/Hash-Brown-Catch-test.apk)**
+[Install from a browser](app/README.md#install-from-your-browser) · [App files (ZIP)](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip) · [Android test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/android-test-v1.0.0/Hash-Brown-Catch-test.apk)
 
-**[PROJECT RECORD](docs/project-record.md)** · **[Team board](https://github.com/orgs/sd5913/projects/6)**
+[Project record](docs/project-record.md) · [Team board](https://github.com/orgs/sd5913/projects/6)
+
+## Screenshots
+
+### Web Version
+
+![Browser game with a Career shift, score and time displays, and the mode selector alongside](docs/images/web-career.jpg)
+
+*Career starts at the Street Stall. The game and mode selector share the browser page.*
+
+<details>
+<summary>More Web Version screenshots · Versus, Avatar Studio and Upgrade Lab</summary>
+
+![Two players use separate catching baskets on the same screen](docs/images/web-multiplayer.jpg)
+
+*Same-screen Versus with separate baskets and scores.*
+
+![Pixel Potato Avatar Studio with a character preview and palette controls](docs/images/web-avatar.jpg)
+
+*Customize a character in the Pixel Potato Avatar Studio.*
+
+![Upgrade Lab showing catcher, auto-bot, magnet and chef skills](docs/images/web-upgrades.jpg)
+
+*Spend coins on gear and automation in the Upgrade Lab.*
+
+</details>
+
+### App Edition screenshots
+
+![App lobby with Play, Shop, Avatar, Leaderboard and Settings](docs/images/app-lobby.jpg)
+
+*The App Edition opens in a dedicated diner lobby.*
+
+<details>
+<summary>More App Edition screenshots · Four modes, fullscreen play and settings</summary>
+
+![Illustrated mode cards for Career, Solo Classic, Versus and Co-op](docs/images/app-mode-selection.jpg)
+
+*Choose from four illustrated mode cards.*
+
+![Fullscreen Solo Classic round with falling hash browns and a catching basket](docs/images/app-gameplay.jpg)
+
+*Play Solo Classic in fullscreen on supported devices.*
+
+![App settings with language, music, sound, fullscreen and install options](docs/images/app-settings.jpg)
+
+*Change language and audio, set fullscreen preferences, or install the App Edition.*
+
+</details>
+
+[Browse historical screenshots in the project record](docs/project-record.md#historical-screenshots)
 
 ## Version update · 30 November 2026
 
-**Arcade App Edition.** Following player feedback on 26 November, We built and published a standalone installable edition that launches from its own icon and requests fullscreen at the start of a round on supported devices. It adds a dedicated lobby, mode selection, separate local saves and four unlockable skins. [App guide](app/README.md) · [Development timeline](docs/project-record.md#development-timeline)
+**Arcade App Edition.** Following player feedback on 26 November, we built and published a standalone installable edition that launches from its own icon and requests fullscreen at the start of a round on supported devices. It adds a dedicated lobby, mode selection, separate local saves and four unlockable skins. [App guide](app/README.md) · [Development timeline](docs/project-record.md#development-timeline)
 
-**Music and mode previews.** Both editions now play *Hash Brown Jamboree*, generated with Suno. Music starts after a player interaction and has its own toggle. The App Edition's mode cards use four static pixel-art covers to illustrate Career progression, Solo Classic, Versus and Co-op.
+**Music and mode previews.** Both editions now play *Hash Brown Jamboree*, generated with Suno. Music starts after a player interaction. In both editions, the in-game speaker menu lets players toggle background music and sound effects separately. The App Edition's mode cards use four static pixel-art covers to illustrate Career progression, Solo Classic, Versus and Co-op.
 
 **Install the PWA** from the browser using the [installation guide](app/README.md#install-from-your-browser). The ZIP contains the standalone web app files for local play. The Android test APK is available from GitHub Releases. Google Play and App Store builds are not currently published.
 
@@ -35,59 +85,7 @@ Web version release: **19 November 2026**. Imported from the supplied complete b
 - Shop selections apply immediately. Manual backgrounds survive reload until a Career stage change restores the stage backdrop.
 - Existing Stage 03 wallet, avatars and local scores migrate when a new-version save does not yet exist. Career upgrades start separately.
 
-[Player guide](https://sd5913.github.io/Hash-Brown-Catch/game/delivery.html). Automated logic and localization checks are recorded below; full browser/device retesting remains outstanding.
-
-## App Edition screenshots
-
-Captured from the playable [App Edition](https://sd5913.github.io/Hash-Brown-Catch/app/).
-
-| App lobby | Mode selection |
-| --- | --- |
-| ![Pixel-art diner lobby with Play, Shop, Avatar, Leaderboard and Settings buttons](docs/images/app-lobby.jpg) | ![Four illustrated cards for Career, Solo Classic, Versus and Co-op](docs/images/app-mode-selection.jpg) |
-
-![Solo Classic round with falling hash browns, a chili bomb, a clock and a catching basket](docs/images/app-gameplay.jpg)
-
-*Solo Classic in fullscreen, with the score, coins and time remaining along the top.*
-
-## Screenshots
-
-The first three images show the earlier prototype captured on 16 November 2026. The later team-supplied images illustrate ranking, Career and scene customization; they are retained as development evidence.
-
-### Breakfast arcade
-
-![Crunch Club game menu and difficulty selection](docs/images/01-game-menu.jpg)
-
-The diner interface, game menu and difficulty selection.
-
-### Same-screen multiplayer
-
-![Two-player game with separate baskets and score displays](docs/images/02-local-multiplayer.jpg)
-
-Two players share one screen, with separate baskets and score displays.
-
-### Pixel Avatar Studio
-
-![Pixel Potato Avatar Studio with character presets and palette controls](docs/images/03-pixel-avatar.jpg)
-
-Character presets, pixel preview and palette controls for personalized potatoes.
-
-### Top Potato Leaderboard
-
-<img width="782" height="644" alt="image" src="https://github.com/user-attachments/assets/681f8abb-f6a2-4174-8db8-5078e9d8ff03" />
-
-Local player rankings and clearly labeled sample targets.
-
-### Promotion mode
-
-<img width="1263" height="776" alt="image" src="https://github.com/user-attachments/assets/69795b3d-324d-4dd6-8f60-0e918d51fe6d" />
-
-Choose the promotion mode and challenge to enter high-end restaurants from street stalls.
-
-### Switch to new scenes
-
-<img width="835" height="699" alt="image" src="https://github.com/user-attachments/assets/bf101372-79a3-4648-a473-d5e8b311318b" />
-
-Spend earned coins on backgrounds and equip them in the Shop.
+[Player guide](https://sd5913.github.io/Hash-Brown-Catch/game/delivery.html). [Automated logic and localization checks](docs/tests/) are available; full browser/device retesting remains outstanding.
 
 ## Team and development
 

@@ -1,11 +1,11 @@
 # Project record
-Updated: 2026-11-30 · [Play the web version](https://sd5913.github.io/Hash-Brown-Catch/game/) · [Play the App Edition](https://sd5913.github.io/Hash-Brown-Catch/app/) · [Team board](https://github.com/orgs/sd5913/projects/6)
+Updated: 2026-12-02 · [Play the web version](https://sd5913.github.io/Hash-Brown-Catch/game/) · [Play the App Edition](https://sd5913.github.io/Hash-Brown-Catch/app/) · [Team board](https://github.com/orgs/sd5913/projects/6)
 
 This page brings together the team's development history, responsibilities, design decisions, feedback and next steps. Dates refer to actual discussions where available; review targets and source-import dates are separate.
 
 ## Contents
 
-[Current build](#current-build) · [Team](#team) · [Development timeline](#development-timeline) · [Feedback and open issues](#feedback-and-open-issues) · [Review snapshots](#review-snapshots) · [Next steps](#next-steps) · [Technical notes](#technical-notes)
+[Current build](#current-build) · [Team](#team) · [Development timeline](#development-timeline) · [Feedback and open issues](#feedback-and-open-issues) · [Review snapshots](#review-snapshots) · [Historical screenshots](#historical-screenshots) · [Next steps](#next-steps) · [Technical notes](#technical-notes)
 
 ## Current build
 
@@ -171,6 +171,46 @@ These are prepared source scopes imported in sequence on 2026-11-16, not backdat
 [Repository Issue #1](https://github.com/sd5913/Hash-Brown-Catch/issues/1), dated 2026-11-15, reported an empty repository and requested a clear concept/audience, runnable interaction, setup, accessible planning, ownership, credits and anonymous playtest evidence with a resulting change.
 
 The subsequent import provides source, setup, snapshots and checks; publication adds a direct playable entry. These do not complete all human testing or establish each person's authorship. Earlier team-entered review summaries mention replay motivation and a player leaderboard. Direct earlier tutor wording is not available in the supplied conversations.
+
+## Historical screenshots
+
+The first three images show the earlier prototype captured on 16 November 2026. The later team-supplied images illustrate ranking, Career and scene customization; they are retained as development evidence.
+
+### Breakfast arcade
+
+![Crunch Club game menu and difficulty selection](images/01-game-menu.jpg)
+
+The diner interface, game menu and difficulty selection.
+
+### Same-screen multiplayer
+
+![Two-player game with separate baskets and score displays](images/02-local-multiplayer.jpg)
+
+Two players share one screen, with separate baskets and score displays.
+
+### Pixel Avatar Studio
+
+![Pixel Potato Avatar Studio with character presets and palette controls](images/03-pixel-avatar.jpg)
+
+Character presets, pixel preview and palette controls for personalized potatoes.
+
+### Top Potato Leaderboard
+
+<img width="782" height="644" alt="Local scores and sample leaderboard targets" src="https://github.com/user-attachments/assets/681f8abb-f6a2-4174-8db8-5078e9d8ff03" />
+
+Local player rankings and clearly labeled sample targets.
+
+### Promotion mode
+
+<img width="1263" height="776" alt="Career promotion mode and restaurant stages" src="https://github.com/user-attachments/assets/69795b3d-324d-4dd6-8f60-0e918d51fe6d" />
+
+Choose the promotion mode and challenge to enter high-end restaurants from street stalls.
+
+### Switch to new scenes
+
+<img width="835" height="699" alt="Unlockable diner backgrounds in the shop" src="https://github.com/user-attachments/assets/bf101372-79a3-4648-a473-d5e8b311318b" />
+
+Spend earned coins on backgrounds and equip them in the Shop.
 
 ## Next steps
 
