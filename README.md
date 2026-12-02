@@ -2,7 +2,7 @@
 
 Catch golden hash browns, dodge burnt bites and chili bombs, and climb six kitchens in a pixel-art breakfast arcade.
 
-**[🌍 Play the Web Version](https://sd5913.github.io/Hash-Brown-Catch/game/)** · **[🎮 Play the App Edition Online](https://sd5913.github.io/Hash-Brown-Catch/app/)** (English, Simplified Chinese, Traditional Chinese, Italian)
+**[Choose Your Edition](https://sd5913.github.io/Hash-Brown-Catch/play/)** · **[🌍 Play the Web Version](https://sd5913.github.io/Hash-Brown-Catch/game/)** · **[🎮 Play the App Edition Online](https://sd5913.github.io/Hash-Brown-Catch/app/)** (English, Simplified Chinese, Traditional Chinese, Italian)
 
 **[📁 Download the App Edition Files (ZIP)](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip)** · **[⬇️ Download Android Test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/android-test-audio-controls/Hash-Brown-Catch-test.apk)** · **[📲 Install from a Browser](app/README.md#install-from-your-browser)**
 
@@ -112,6 +112,8 @@ Download and extract [the repository ZIP](https://github.com/sd5913/Hash-Brown-C
 - macOS/Linux: `python3 Launch-Game.py`
 - Windows: `py -3 Launch-Game.py`
 
+You can also use `Start-Game-Mac.command` on macOS or `Start-Game-Windows.bat` on Windows. The launcher opens the edition selection page (`/play/`), with direct access to the Web Version (`/game/`) and App Edition (`/app/`) on the same local server.
+
 Python 3 and a modern browser are required. Keep the terminal open; Ctrl+C stops the server. Do not open the HTML with file://. All runtime assets are bundled; no npm installation or API key is needed.
 
 ## Repository guide
@@ -124,7 +126,8 @@ Python 3 and a modern browser are required. Keep the terminal open; Ctrl+C stops
 | `docs/credits.md` | Asset sources, AI assistance and licenses |
 | `docs/tests/` | Automated check results |
 | `docs/import-manifest.json` | Original source-import provenance |
-| Root launch files and `index.html` | Local startup and online entry |
+| `play/` | Game edition selection page |
+| Root launch files and `index.html` | Local startup and legacy Web Version entry |
 
 Optional checks: from `game/`, run `node check-stage.cjs`, `node check-rules.cjs`, `node check-progression.cjs`, `node check-innovations.cjs` and `node check-i18n.cjs`. See [recorded output](docs/tests/automated-results.txt) and [credits](docs/credits.md).
 
