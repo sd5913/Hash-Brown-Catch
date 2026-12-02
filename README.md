@@ -39,16 +39,26 @@ Move with mouse/touch, arrow keys or A/D. Press Space/P to pause, Esc to exit or
 
 ### Detailed game rules and progression
 
-| Feature | Rules and details |
-| --- | --- |
-| **Scoring** | <img src="docs/images/items/golden.svg" width="26" height="26" alt="" /> **Golden catch:** +10 score and +2 coins.<br>Miss: −2 score.<br><img src="docs/images/items/burnt.svg" width="26" height="26" alt="" /> **Burnt catch:** −10 score.<br><img src="docs/images/items/bomb.svg" width="26" height="26" alt="" /> **Bomb:** −20 score.<br>Score never drops below zero. |
-| **Multiplayer** | Versus includes basket bumps. Alternating Co-op catches earn +5 relay score. |
-| **Career progression** | Street Stall → Wallace → Burger King → McD → KFC → Blue Frog. Promotion targets, wage multipliers, bonuses and unlockable backgrounds. |
-| **Equipment & skills** | Spend earned coins on catcher width, an automatic second catcher, magnet strength and chef skills. |
-| **Power-ups & special events** | <img src="docs/images/items/clock.svg" width="26" height="26" alt="" /> **Clock:** +5 seconds (maximum 15 extra seconds per round) and triggers golden-only Fever.<br><img src="docs/images/items/coffee.svg" width="26" height="26" alt="" /> **Coffee:** Slows drops.<br><img src="docs/images/items/cola.svg" width="26" height="26" alt="" /> **Cola:** Provides a shield.<br><img src="docs/images/items/spud-imp.svg" width="26" height="26" alt="" /> **Spud Imp:** Rare event that doubles round coins. |
-| **Shop & customisation** | Shop selections apply immediately. Manual backgrounds persist after reload until a Career stage change restores the stage backdrop. |
-| **Saves & rankings** | Progress and rankings stay in the current browser. House targets are demo benchmarks. |
-| **Save migration** | Existing Stage 03 wallet, avatars and local scores migrate if a new-version save does not yet exist. Career upgrades start separately. |
+<table>
+<thead><tr><th>Feature</th><th align="center">Icon</th><th>Item / mechanic</th><th>Rules and details</th></tr></thead>
+<tbody>
+<tr><td rowspan="5"><strong>Scoring</strong></td><td align="center" valign="middle"><img src="docs/images/items/golden.svg" width="28" height="28" alt="" /></td><td valign="middle"><strong>Golden catch</strong></td><td valign="middle">+10 score and +2 coins.</td></tr>
+<tr><td align="center">—</td><td><strong>Miss</strong></td><td>−2 score.</td></tr>
+<tr><td align="center" valign="middle"><img src="docs/images/items/burnt.svg" width="28" height="28" alt="" /></td><td valign="middle"><strong>Burnt catch</strong></td><td valign="middle">−10 score.</td></tr>
+<tr><td align="center" valign="middle"><img src="docs/images/items/bomb.svg" width="28" height="28" alt="" /></td><td valign="middle"><strong>Bomb</strong></td><td valign="middle">−20 score.</td></tr>
+<tr><td colspan="3">Score never drops below zero.</td></tr>
+<tr><td><strong>Multiplayer</strong></td><td colspan="3">Versus includes basket bumps. Alternating Co-op catches earn +5 relay score.</td></tr>
+<tr><td><strong>Career progression</strong></td><td colspan="3">Street Stall → Wallace → Burger King → McD → KFC → Blue Frog.<br>Promotion targets, wage multipliers, bonuses and unlockable backgrounds.</td></tr>
+<tr><td><strong>Equipment &amp; skills</strong></td><td colspan="3">Spend earned coins on catcher width, an automatic second catcher, magnet strength and chef skills.</td></tr>
+<tr><td rowspan="4"><strong>Power-ups &amp; special events</strong></td><td align="center" valign="middle"><img src="docs/images/items/clock.svg" width="28" height="28" alt="" /></td><td valign="middle"><strong>Clock</strong></td><td valign="middle">Adds 5 seconds and triggers golden-only Fever. Maximum 15 extra seconds per round.</td></tr>
+<tr><td align="center" valign="middle"><img src="docs/images/items/coffee.svg" width="28" height="28" alt="" /></td><td valign="middle"><strong>Coffee</strong></td><td valign="middle">Slows drops.</td></tr>
+<tr><td align="center" valign="middle"><img src="docs/images/items/cola.svg" width="28" height="28" alt="" /></td><td valign="middle"><strong>Cola</strong></td><td valign="middle">Provides a shield.</td></tr>
+<tr><td align="center" valign="middle"><img src="docs/images/items/spud-imp.svg" width="28" height="28" alt="" /></td><td valign="middle"><strong>Spud Imp</strong></td><td valign="middle">Rare event that doubles round coins.</td></tr>
+<tr><td><strong>Shop &amp; customisation</strong></td><td colspan="3">Shop selections apply immediately. Manual backgrounds persist after reload until a Career stage change restores the stage backdrop.</td></tr>
+<tr><td><strong>Saves &amp; rankings</strong></td><td colspan="3">Progress and rankings stay in the current browser. House targets are demo benchmarks.</td></tr>
+<tr><td><strong>Save migration</strong></td><td colspan="3">Existing Stage 03 wallet, avatars and local scores migrate if a new-version save does not yet exist. Career upgrades start separately.</td></tr>
+</tbody>
+</table>
 
 ---
 
