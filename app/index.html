@@ -28,6 +28,29 @@
 <script defer src="app.js?v=diner2"></script>
 <link rel="stylesheet" href="music.css?v=jamboree2"/>
 <script defer src="music.js?v=jamboree2"></script>
+<style>
+  .audio-settings { position: relative; flex: 0 0 auto; }
+  .audio-settings > summary { display: grid; place-items: center; list-style: none; cursor: pointer; }
+  .audio-settings > summary::-webkit-details-marker { display: none; }
+  .audio-settings .speaker { display: block; width: 20px; height: 20px; }
+  .audio-settings .speaker-muted,
+  .audio-settings[data-muted] .speaker-active { display: none; }
+  .audio-settings[data-muted] .speaker-muted { display: block; }
+  .audio-settings .sound-panel {
+    position: absolute; z-index: 50; top: calc(100% + 6px); right: 0;
+    width: min(220px, 75vw); padding: 8px; background: #fff5df;
+    color: #4c281d; border: 2px solid #995539; box-shadow: 0 4px #4c281d45;
+  }
+  .sound-panel button {
+    width: 100%; min-height: 44px; display: flex; justify-content: space-between; align-items: center;
+    gap: 8px; padding: 5px 8px; border: 0; background: transparent; color: inherit;
+    text-align: left; font: inherit; font-size: 14px; cursor: pointer;
+  }
+  .sound-panel button:hover, .sound-panel button:focus-visible { background: #f4dfb7; }
+  .sound-panel button strong { color: #6f5144; white-space: nowrap; font-size: 12px; }
+  .sound-panel button[aria-pressed="true"] strong { color: #375432; }
+  #audio-controls-source { display: none !important; }
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -102,8 +125,30 @@
     <div class="score-cell coin-cell"><span>RUN COINS</span><strong id="run-coins">000</strong></div>
     <div class="timer-cell"><span>TIME LEFT</span><strong id="timer">00:45</strong></div>
     <div class="game-controls">
+      <details class="audio-settings" id="audio-settings">
+        <summary class="icon-button" aria-label="Sound settings" title="Sound settings">
+          <svg class="speaker speaker-active" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path fill="currentColor" d="M3 9h4l6-5v16l-6-5H3z"/>
+            <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M16 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/>
+          </svg>
+          <svg class="speaker speaker-muted" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <mask id="speaker-slash-gap">
+              <rect width="24" height="24" fill="white"/>
+              <path d="m4 4 16 16" stroke="black" stroke-width="4.5"/>
+            </mask>
+            <path fill="currentColor" mask="url(#speaker-slash-gap)" d="M3 9h4l6-5v16l-6-5H3z"/>
+            <path d="m4 4 16 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </summary>
+        <div class="sound-panel">
+          <button type="button" id="audio-music" aria-pressed="false"><span>Background music</span><strong aria-hidden="true"></strong></button>
+          <button type="button" id="audio-effects" aria-pressed="true"><span>Game sound effects</span><strong aria-hidden="true"></strong></button>
+        </div>
+      </details>
+      <div id="audio-controls-source" hidden>
       <button type="button" class="icon-button" data-user-text data-music-toggle aria-pressed="false"><span aria-hidden="true" data-music-icon>♫</span><span data-music-label>Music</span></button>
       <button aria-label="Mute sound" aria-pressed="false" class="icon-button" id="sound-button" title="Mute sound" type="button">♪</button>
+      </div>
       <button aria-label="Pause game" class="icon-button" disabled="" id="pause-button" title="Pause game (SPACE)" type="button">Ⅱ</button>
       <button aria-label="Exit to menu (ESC)" class="icon-button exit-btn" disabled="" id="exit-button" title="Exit to menu (ESC)" type="button">✕</button>
       <button aria-label="Enter fullscreen" class="icon-button" id="fullscreen-button" title="Fullscreen" type="button">⛶</button>
@@ -492,5 +537,57 @@
   </div>
 </dialog>
 <div aria-live="polite" class="sr-only" id="announcer"></div>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const menu = document.getElementById('audio-settings');
+    const opener = menu.querySelector('summary');
+    const music = document.querySelector('#audio-controls-source [data-music-toggle]');
+    const effects = document.getElementById('sound-button');
+    const rows = [
+      [document.getElementById('audio-music'), music, 'true'],
+      [document.getElementById('audio-effects'), effects, 'false']
+    ];
+    const labels = {
+      en: ['Sound settings', 'Background music', 'Game sound effects', 'On', 'Off'],
+      zh: ['声音设置', '背景音乐', '游戏音效', '开', '关'],
+      'zh-HK': ['聲音設定', '背景音樂', '遊戲音效', '開', '關'],
+      it: ['Impostazioni audio', 'Musica di sottofondo', 'Effetti sonori', 'Attivi', 'Disattivi']
+    };
+    function refresh() {
+      const [title, musicLabel, effectsLabel, on, off] = labels[window.CrunchI18n?.language] || labels.en;
+      opener.setAttribute('aria-label', title);
+      opener.title = title;
+      const names = [musicLabel, effectsLabel];
+      const active = rows.map(([row, control, onValue], index) => {
+        const enabled = control.getAttribute('aria-pressed') === onValue;
+        row.setAttribute('aria-pressed', String(enabled));
+        row.querySelector('span').textContent = names[index];
+        row.querySelector('strong').textContent = enabled ? on : off;
+        return enabled;
+      });
+      menu.toggleAttribute('data-muted', !active.some(Boolean));
+    }
+    const observer = new MutationObserver(refresh);
+    for (const [row, control] of rows) {
+      row.addEventListener('click', () => {
+        control.click();
+        refresh();
+      });
+      observer.observe(control, { attributes: true, attributeFilter: ['aria-pressed'] });
+    }
+    document.addEventListener('click', event => {
+      if (menu.open && !menu.contains(event.target) && !event.target.closest('#audio-controls-source')) menu.open = false;
+    });
+    window.addEventListener('keydown', event => {
+      if (event.key !== 'Escape' || !menu.open) return;
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      menu.open = false;
+      opener.focus();
+    }, true);
+    window.addEventListener('crunch-language-change', refresh);
+    refresh();
+  });
+</script>
 </body>
 </html>

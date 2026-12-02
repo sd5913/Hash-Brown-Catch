@@ -27,19 +27,10 @@
   .audio-settings { position: relative; flex: 0 0 auto; }
   .audio-settings > summary { display: grid; place-items: center; list-style: none; cursor: pointer; }
   .audio-settings > summary::-webkit-details-marker { display: none; }
-  .audio-settings .speaker { position: relative; width: 22px; height: 18px; }
-  .audio-settings .speaker::before {
-    content: ""; position: absolute; inset: 2px auto 2px 0; width: 12px; background: currentColor;
-    clip-path: polygon(0 30%, 35% 30%, 100% 0, 100% 100%, 35% 70%, 0 70%);
-  }
-  .audio-settings .speaker::after {
-    content: ""; position: absolute; right: 0; top: 1px; width: 9px; height: 16px;
-    border-right: 2px solid currentColor; border-radius: 50%;
-  }
-  .audio-settings[data-muted] .speaker::after {
-    right: 4px; width: 2px; background: currentColor; border: 0; border-radius: 0;
-    transform: rotate(42deg);
-  }
+  .audio-settings .speaker { display: block; width: 20px; height: 20px; }
+  .audio-settings .speaker-muted,
+  .audio-settings[data-muted] .speaker-active { display: none; }
+  .audio-settings[data-muted] .speaker-muted { display: block; }
   .audio-settings .sound-panel {
     position: absolute; z-index: 50; top: calc(100% + 6px); right: 0;
     width: min(220px, 75vw); padding: 8px; background: #fff5df;
@@ -93,7 +84,20 @@
     <div class="timer-cell"><span>TIME LEFT</span><strong id="timer">00:45</strong></div>
     <div class="game-controls">
       <details class="audio-settings" id="audio-settings">
-        <summary class="icon-button" aria-label="Sound settings" title="Sound settings"><span class="speaker" aria-hidden="true"></span></summary>
+        <summary class="icon-button" aria-label="Sound settings" title="Sound settings">
+          <svg class="speaker speaker-active" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path fill="currentColor" d="M3 9h4l6-5v16l-6-5H3z"/>
+            <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M16 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/>
+          </svg>
+          <svg class="speaker speaker-muted" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <mask id="speaker-slash-gap">
+              <rect width="24" height="24" fill="white"/>
+              <path d="m4 4 16 16" stroke="black" stroke-width="4.5"/>
+            </mask>
+            <path fill="currentColor" mask="url(#speaker-slash-gap)" d="M3 9h4l6-5v16l-6-5H3z"/>
+            <path d="m4 4 16 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </summary>
         <div class="sound-panel">
           <button type="button" id="audio-music" aria-pressed="false"><span>Background music</span><strong aria-hidden="true"></strong></button>
           <button type="button" id="audio-effects" aria-pressed="true"><span>Game sound effects</span><strong aria-hidden="true"></strong></button>
@@ -472,7 +476,7 @@
   document.addEventListener('DOMContentLoaded', () => {
     const menu = document.getElementById('audio-settings');
     const opener = menu.querySelector('summary');
-    const music = document.querySelector('[data-music-toggle]');
+    const music = document.querySelector('#audio-controls-source [data-music-toggle]');
     const effects = document.getElementById('sound-button');
     const rows = [
       [document.getElementById('audio-music'), music, 'true'],
