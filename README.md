@@ -37,20 +37,18 @@ Move with mouse/touch, arrow keys or A/D. Press Space/P to pause, Esc to exit or
 
 [Full player guide](https://sd5913.github.io/Hash-Brown-Catch/game/delivery.html)
 
-<details>
-<summary>Detailed game rules and progression</summary>
+### Detailed game rules and progression
 
-- Golden catch: +10 score and +2 coins. Miss: -2; burnt catch: -10; bomb: -20. Score never drops below zero.
-- Versus includes basket bumps; alternating Co-op catches earn +5 relay score.
-- Saves and rankings stay in the current browser. House targets are demo benchmarks.
-
-- Career: Street Stall → Wallace → Burger King → McD → KFC → Blue Frog, with promotion targets, wage multipliers, bonuses and unlockable backgrounds.
-- Upgrade catcher width, an automatic second catcher, magnet strength and chef skills using earned coins.
-- Clocks add 5 seconds (15 extra maximum per round) and trigger golden-only Fever; coffee slows drops; cola provides a shield. The rare Spud Imp doubles round coins.
-- Shop selections apply immediately. Manual backgrounds survive reload until a Career stage change restores the stage backdrop.
-- Existing Stage 03 wallet, avatars and local scores migrate when a new-version save does not yet exist. Career upgrades start separately.
-
-</details>
+| Feature | Rules and details |
+| --- | --- |
+| Scoring | Golden catch: +10 score and +2 coins. Miss: −2 score; burnt catch: −10; bomb: −20. Score never drops below zero. |
+| Multiplayer | Versus includes basket bumps. Alternating Co-op catches earn +5 relay score. |
+| Career progression | Street Stall → Wallace → Burger King → McD → KFC → Blue Frog. Promotion targets, wage multipliers, bonuses and unlockable backgrounds. |
+| Equipment & skills | Spend earned coins on catcher width, an automatic second catcher, magnet strength and chef skills. |
+| Power-ups & special events | Clocks add 5 seconds (maximum 15 extra seconds per round) and trigger golden-only Fever. Coffee slows drops; cola provides a shield. The rare Spud Imp doubles round coins. |
+| Shop & customisation | Shop selections apply immediately. Manual backgrounds persist after reload until a Career stage change restores the stage backdrop. |
+| Saves & rankings | Progress and rankings stay in the current browser. House targets are demo benchmarks. |
+| Save migration | Existing Stage 03 wallet, avatars and local scores migrate if a new-version save does not yet exist. Career upgrades start separately. |
 
 ---
 
