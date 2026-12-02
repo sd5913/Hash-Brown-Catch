@@ -1,10 +1,14 @@
 # Hash Brown Catch — Crunch Club
 
+[![Latest release](https://img.shields.io/github/v/release/sd5913/Hash-Brown-Catch)](https://github.com/sd5913/Hash-Brown-Catch/releases/latest) ![Platforms](https://img.shields.io/badge/platform-Web%20%7C%20PWA%20%7C%20Android-blue) ![Languages](https://img.shields.io/badge/languages-4-informational) ![Built with p5.js](https://img.shields.io/badge/built%20with-p5.js-ed225d)
+
 Catch golden hash browns, dodge burnt bites and chili bombs, and climb six kitchens in a pixel-art breakfast arcade.
 
 **[Choose Your Edition](https://sd5913.github.io/Hash-Brown-Catch/play/)** · **[🌍 Play the Web Version](https://sd5913.github.io/Hash-Brown-Catch/game/)** · **[🎮 Play the App Edition Online](https://sd5913.github.io/Hash-Brown-Catch/app/)** (English, Simplified Chinese, Traditional Chinese, Italian)
 
-**[📁 Download the App Edition Files (ZIP)](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip)** · **[⬇️ Download Android Test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/android-test-audio-controls/Hash-Brown-Catch-test.apk)** · **[📲 Install from a Browser](app/README.md#install-from-your-browser)**
+**[Latest Release & Downloads](https://github.com/sd5913/Hash-Brown-Catch/releases/latest)**
+
+**[📁 Download the App Edition Files (ZIP)](https://github.com/sd5913/Hash-Brown-Catch/releases/download/v1.0.0/Hash-Brown-Catch-v1.0.0-App-Edition.zip)** · **[⬇️ Download Android Test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/v1.0.0/Hash-Brown-Catch-v1.0.0-Android-Test.apk)** · **[📲 Install from a Browser](app/README.md#install-from-your-browser)**
 
 **[Project Record](docs/project-record.md)** · **[Team Board](https://github.com/orgs/sd5913/projects/6)**
 
@@ -86,6 +90,10 @@ _Open Sound Settings to control background music and game sound effects independ
 [Browse historical screenshots in the project record](docs/project-record.md#historical-screenshots)
 
 ## Version updates
+
+**3 December 2026 (HKT) · v1.0.0 official release.** Published the first tagged project release with Web and App editions, a standalone App ZIP and a debug-signed Android test APK. [Release notes and downloads](https://github.com/sd5913/Hash-Brown-Catch/releases/tag/v1.0.0).
+
+**3 December 2026 (HKT) · Local launcher update (post-release).** The main branch now opens the edition selection page for local Web and App play. The v1.0.0 source snapshot remains unchanged.
 
 **30 November 2026 · Arcade App Edition.** Following player feedback on 26 November, we built and published a standalone installable edition that launches from its own icon and requests fullscreen at the start of a round on supported devices. It adds a dedicated lobby, mode selection, separate local saves and four unlockable skins. [App guide](app/README.md) · [Development timeline](docs/project-record.md#development-timeline)
 
