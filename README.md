@@ -6,7 +6,7 @@ Catch golden hash browns, dodge burnt bites and chili bombs, and climb six kitch
 
 Four game modes · Four languages · Web, PWA & Android test build
 
-**[▶️ Play Now](https://sd5913.github.io/Hash-Brown-Catch/play/)** · **[✅ Latest Release & Downloads](https://github.com/sd5913/Hash-Brown-Catch/releases/latest)**
+**[<img src="game/assets/favicon.svg" width="20" height="20" alt="" /> Play Now](https://sd5913.github.io/Hash-Brown-Catch/play/)** · **[<img src="docs/images/items/nav-release.svg" width="20" height="20" alt="" /> Latest Release & Downloads](https://github.com/sd5913/Hash-Brown-Catch/releases/latest)**
 
 **[Project Record](https://github.com/sd5913/Hash-Brown-Catch/blob/main/docs/project-record.md)** · **[Team Board](https://github.com/orgs/sd5913/projects/6)**
 
@@ -16,8 +16,8 @@ Four game modes · Four languages · Web, PWA & Android test build
 
 | Edition | Access |
 | --- | --- |
-| Web | [🌍 Play in your browser](https://sd5913.github.io/Hash-Brown-Catch/game/) |
-| App / PWA | [🎮 Play online](https://sd5913.github.io/Hash-Brown-Catch/app/) · [Installation guide](app/README.md#install-from-your-browser) |
+| Web | [<img src="docs/images/items/nav-web.svg" width="20" height="20" alt="" /> Play in your browser](https://sd5913.github.io/Hash-Brown-Catch/game/) |
+| App / PWA | [<img src="docs/images/items/nav-arcade.svg" width="20" height="20" alt="" /> Play online](https://sd5913.github.io/Hash-Brown-Catch/app/) · [Installation guide](app/README.md#install-from-your-browser) |
 | Standalone App | [Download ZIP](https://github.com/sd5913/Hash-Brown-Catch/releases/download/v1.0.0/Hash-Brown-Catch-v1.0.0-App-Edition.zip) |
 | Android | [Download test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/v1.0.0/Hash-Brown-Catch-v1.0.0-Android-Test.apk) |
 
