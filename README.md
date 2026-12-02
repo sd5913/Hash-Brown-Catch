@@ -6,7 +6,7 @@ Catch golden hash browns, dodge burnt bites and chili bombs, and climb six kitch
 
 [English](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=en) · [简体中文](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=zh) · [繁體中文](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=zh-HK) · [Italiano](https://sd5913.github.io/Hash-Brown-Catch/game/?lang=it)
 
-[Install from a browser](app/README.md#install-from-your-browser) · [App files (ZIP)](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip) · [Earlier Android test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/android-test-v1.0.0/Hash-Brown-Catch-test.apk)
+[Install from a browser](app/README.md#install-from-your-browser) · [App files (ZIP)](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip) · [Download Android test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/android-test-audio-controls/Hash-Brown-Catch-test.apk)
 
 [Project record](docs/project-record.md) · [Team board](https://github.com/orgs/sd5913/projects/6)
 
@@ -36,7 +36,7 @@ Catch golden hash browns, dodge burnt bites and chili bombs, and climb six kitch
 
 **Music and mode previews.** Both editions now play *Hash Brown Jamboree*, generated with Suno. Music starts after a player interaction. In both editions, the in-game speaker menu lets players toggle background music and sound effects separately. The App Edition's mode cards use four static pixel-art covers to illustrate Career progression, Solo Classic, Versus and Co-op.
 
-**Install the PWA** from the browser using the [installation guide](app/README.md#install-from-your-browser). The ZIP contains the standalone web app files for local play. The Android test APK on GitHub Releases is an earlier build. Use the online App Edition or the ZIP for the current sound controls. Google Play and App Store builds are not currently published.
+**Install the PWA** from the browser using the [installation guide](app/README.md#install-from-your-browser). The ZIP contains the standalone web app files for local play. The current [Android test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/android-test-audio-controls/Hash-Brown-Catch-test.apk) includes the unified sound settings and is debug-signed for direct installation. Google Play and App Store builds are not currently published.
 
 ## The game
 
@@ -46,8 +46,6 @@ Six-stage Career, solo and same-screen VS/co-op, adjustable arcade difficulty, p
 - Golden catch: +10 score and +2 coins. Miss: -2; burnt catch: -10; bomb: -20. Score never drops below zero.
 - Two-player: P1 uses A/D; P2 uses arrows or mouse. VS includes basket bumps; alternating co-op catches earn +5 relay score.
 - Saves and rankings stay in the current browser. House targets are demo benchmarks.
-
-Web version release: **19 November 2026**. Imported from the supplied complete build, originally packaged under a 3 December review folder. The release date does not change Git commit history.
 
 - Career: Street Stall → Wallace → Burger King → McD → KFC → Blue Frog, with promotion targets, wage multipliers, bonuses and unlockable backgrounds.
 - Upgrade catcher width, an automatic second catcher, magnet strength and chef skills using earned coins.

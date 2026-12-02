@@ -24,7 +24,7 @@ The installed game launches from its own icon. The game requests fullscreen at t
 
 The [App Edition ZIP](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip) contains the standalone web app files. Chrome, Edge and Safari install the PWA directly from the online link above.
 
-No app-store builds are currently published. An Android APK for direct installation requires a signed Android build. New Google Play submissions use a signed Android App Bundle (AAB). iPhone and iPad store distribution requires a signed iOS build and App Review.
+The current [Android test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/android-test-audio-controls/Hash-Brown-Catch-test.apk) is debug-signed for direct installation and includes the unified sound settings. Google Play and App Store builds are not currently published. New Google Play submissions use a signed Android App Bundle (AAB). iPhone and iPad store distribution requires a signed iOS build and App Review.
 
 ## Included files
 
