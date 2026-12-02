@@ -42,8 +42,8 @@ Move with mouse/touch, arrow keys or A/D. Press Space/P to pause, Esc to exit or
 <table>
 <thead><tr><th>Feature</th><th align="center">Icon</th><th>Item / mechanic</th><th>Rules and details</th></tr></thead>
 <tbody>
-<tr><td rowspan="5"><strong>Scoring</strong></td><td align="center" valign="middle"><img src="docs/images/items/golden.svg" width="28" height="28" alt="" /></td><td valign="middle"><strong>Golden catch</strong></td><td valign="middle">+10 score and +2 coins.</td></tr>
-<tr><td align="center">—</td><td><strong>Miss</strong></td><td>−2 score.</td></tr>
+<tr><td rowspan="5"><strong>Scoring</strong></td><td rowspan="2" align="center" valign="middle"><img src="docs/images/items/golden.svg" width="28" height="28" alt="Golden hash brown" /></td><td valign="middle"><strong>Golden catch</strong></td><td valign="middle">+10 score and +2 coins.</td></tr>
+<tr><td><strong>Miss</strong></td><td>−2 score.</td></tr>
 <tr><td align="center" valign="middle"><img src="docs/images/items/burnt.svg" width="28" height="28" alt="" /></td><td valign="middle"><strong>Burnt catch</strong></td><td valign="middle">−10 score.</td></tr>
 <tr><td align="center" valign="middle"><img src="docs/images/items/bomb.svg" width="28" height="28" alt="" /></td><td valign="middle"><strong>Bomb</strong></td><td valign="middle">−20 score.</td></tr>
 <tr><td colspan="3">Score never drops below zero.</td></tr>
