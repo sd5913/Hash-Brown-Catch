@@ -64,7 +64,7 @@ Move with mouse/touch, arrow keys or A/D. Press Space/P to pause, Esc to exit or
 
 ## Screenshots
 
-### Web Version
+### <img src="docs/images/items/nav-web.svg" width="24" height="24" alt="" /> Web Version
 
 #### Web Homepage
 
@@ -92,7 +92,7 @@ _Spend coins on a wider catcher, an auto-bot, a magnet, or chef skills._
 
 ---
 
-### App Edition screenshots
+### <img src="docs/images/items/nav-arcade.svg" width="24" height="24" alt="" /> App Edition
 
 #### Diner Lobby
 
