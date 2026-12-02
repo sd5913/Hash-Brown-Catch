@@ -1,10 +1,8 @@
 # Hash Brown Catch — Crunch Club
 
-[![Latest release](https://img.shields.io/github/v/release/sd5913/Hash-Brown-Catch)](https://github.com/sd5913/Hash-Brown-Catch/releases/latest)
-
 Catch golden hash browns, dodge burnt bites and chili bombs, and climb six kitchens in a pixel-art breakfast arcade.
 
-Four game modes · Four languages · Web, PWA & Android test build
+**v1.0.0** · Four game modes · Four languages · Web, PWA & Android test build
 
 **[<img src="game/assets/favicon.svg" width="20" height="20" alt="" /> Play Now](https://sd5913.github.io/Hash-Brown-Catch/play/)** · **[<img src="docs/images/items/nav-release.svg" width="20" height="20" alt="" /> Latest Release & Downloads](https://github.com/sd5913/Hash-Brown-Catch/releases/latest)**
 
