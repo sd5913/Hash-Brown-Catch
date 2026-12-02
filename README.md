@@ -2,39 +2,79 @@
 
 Catch golden hash browns, dodge burnt bites and chili bombs, and climb six kitchens in a pixel-art breakfast arcade.
 
-**[🌍 Play the Web Version](https://sd5913.github.io/Hash-Brown-Catch/game/)** · **[🎮 Play the App Edition Online](https://sd5913.github.io/Hash-Brown-Catch/app/)** (English, 简体中文, 繁體中文, Italiano)
+**[🌍 Play the Web Version](https://sd5913.github.io/Hash-Brown-Catch/game/)** · **[🎮 Play the App Edition Online](https://sd5913.github.io/Hash-Brown-Catch/app/)** (English, Simplified Chinese, Traditional Chinese, Italian)
 
-**[📁 Download the App Edition Files (ZIP)](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip)** · **[⬇️ Download Android Test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/android-test-audio-controls/Hash-Brown-Catch-test.apk)** · [Install from a browser](app/README.md#install-from-your-browser)
+**[📁 Download the App Edition Files (ZIP)](https://github.com/sd5913/Hash-Brown-Catch/archive/refs/heads/arcade-download.zip)** · **[⬇️ Download Android Test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/android-test-audio-controls/Hash-Brown-Catch-test.apk)** · **[📲 Install from a Browser](app/README.md#install-from-your-browser)**
 
-**[PROJECT RECORD](docs/project-record.md)** · **[Team board](https://github.com/orgs/sd5913/projects/6)**
+**[Project Record](docs/project-record.md)** · **[Team Board](https://github.com/orgs/sd5913/projects/6)**
+
+[Web Screenshots](#web-version) · [App Screenshots](#app-edition-screenshots) · [How to Play](#the-game) · [Run Locally](#run-locally)
 
 ## Screenshots
 
 ### Web Version
 
-| Web Version homepage | Same-screen Versus |
-| --- | --- |
-| ![Web Version homepage showing the Blue Frog Bistro Career stage, game controls, and six-stage progression](docs/images/web-homepage.png) | ![Versus match with two players, separate baskets and scores](docs/images/web-multiplayer.jpg) |
-| **Pixel Potato Avatar Studio** | **Upgrade Lab** |
-| ![Avatar Studio with a pixel character preview and palette controls](docs/images/web-avatar.jpg) | ![Upgrade Lab showing catcher, auto-bot, magnet and chef skill upgrades](docs/images/web-upgrades.jpg) |
+#### Web Homepage
+
+![Web Version homepage showing the Blue Frog Bistro Career stage, game controls, and six-stage progression](docs/images/web-homepage.png)
+
+_The web homepage shows the Blue Frog Bistro stage alongside the six-kitchen Career ladder._
+
+#### Same-Screen Versus
+
+![Versus match with two players, separate baskets and scores](docs/images/web-multiplayer.jpg)
+
+_Two players share the playfield and compete with separate baskets and scores._
+
+#### Pixel Potato Avatar Studio
+
+![Avatar Studio with a pixel character preview and palette controls](docs/images/web-avatar.jpg)
+
+_Preview a custom potato avatar and adjust its palette before saving it._
+
+#### Upgrade Lab
+
+![Upgrade Lab showing catcher, auto-bot, magnet and chef skill upgrades](docs/images/web-upgrades.jpg)
+
+_Spend coins on a wider catcher, an auto-bot, a magnet, or chef skills._
 
 ### App Edition screenshots
 
-| Diner lobby | Four game modes |
-| --- | --- |
-| ![App lobby with Play, Shop, Avatar, Leaderboard and Settings](docs/images/app-lobby.jpg) | ![Illustrated mode cards for Career, Solo Classic, Versus and Co-op](docs/images/app-mode-selection.jpg) |
-| **Solo Classic in fullscreen** | **Settings and audio** |
-| ![Fullscreen Solo Classic with falling hash browns and a catching basket](docs/images/app-gameplay.jpg) | ![App Settings with the Sound settings group expanded to show music and sound effects](docs/images/app-settings.jpg) |
+#### Diner Lobby
+
+![App lobby with Play, Shop, Avatar, Leaderboard and Settings](docs/images/app-lobby.jpg)
+
+_Start a round or open the Shop, Avatar Studio, Leaderboard, and Settings from the lobby._
+
+#### Four Game Modes
+
+![Illustrated mode cards for Career, Solo Classic, Versus and Co-op](docs/images/app-mode-selection.jpg)
+
+_Choose from illustrated cards for Career, Solo Classic, Versus, and Co-op._
+
+#### Solo Classic in Fullscreen
+
+![Fullscreen Solo Classic with falling hash browns and a catching basket](docs/images/app-gameplay.jpg)
+
+_Catch falling hash browns and dodge hazards while tracking score, coins, and time._
+
+#### Sound Settings
+
+![App Settings with the Sound settings group expanded to show music and sound effects](docs/images/app-settings.jpg)
+
+_Open Sound Settings to control background music and game sound effects independently._
 
 [Browse historical screenshots in the project record](docs/project-record.md#historical-screenshots)
 
-## Version update · 30 November 2026
+## Version updates
 
-**Arcade App Edition.** Following player feedback on 26 November, we built and published a standalone installable edition that launches from its own icon and requests fullscreen at the start of a round on supported devices. It adds a dedicated lobby, mode selection, separate local saves and four unlockable skins. [App guide](app/README.md) · [Development timeline](docs/project-record.md#development-timeline)
+**30 November 2026 · Arcade App Edition.** Following player feedback on 26 November, we built and published a standalone installable edition that launches from its own icon and requests fullscreen at the start of a round on supported devices. It adds a dedicated lobby, mode selection, separate local saves and four unlockable skins. [App guide](app/README.md) · [Development timeline](docs/project-record.md#development-timeline)
 
-**Music and mode previews.** Both editions now play *Hash Brown Jamboree*, generated with Suno. Music starts after a player interaction. In both editions, the in-game speaker menu lets players toggle background music and sound effects separately. The App Edition's mode cards use four static pixel-art covers to illustrate Career progression, Solo Classic, Versus and Co-op.
+**Music and mode previews.** Both editions now play *Hash Brown Jamboree*, generated with Suno. Music starts after a player interaction. The App Edition's mode cards use four static pixel-art covers to illustrate Career progression, Solo Classic, Versus and Co-op.
 
-**Install the PWA** from the browser using the [installation guide](app/README.md#install-from-your-browser). The ZIP contains the standalone web app files for local play. The current [Android test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/android-test-audio-controls/Hash-Brown-Catch-test.apk) includes the unified sound settings and is debug-signed for direct installation. Google Play and App Store builds are not currently published.
+**2 December 2026 · Audio controls and Android update.** Both editions now use a single in-game speaker menu with independent music and effects toggles. The [updated Android test APK](https://github.com/sd5913/Hash-Brown-Catch/releases/download/android-test-audio-controls/Hash-Brown-Catch-test.apk) includes the App audio controls.
+
+**Install the PWA** from the browser using the [installation guide](app/README.md#install-from-your-browser). The ZIP contains the standalone web app files for local play. The Android test APK is debug-signed for direct installation. Google Play and App Store builds are not currently published.
 
 ## The game
 
@@ -76,7 +116,8 @@ Python 3 and a modern browser are required. Keep the terminal open; Ctrl+C stops
 
 | Location | Purpose |
 | --- | --- |
-| `game/` | Playable game, source, assets and rule-check scripts |
+| `game/` | Web Version, source, assets and rule-check scripts |
+| `app/` | Installable App Edition, offline assets and installation guide |
 | `docs/project-record.md` | Consolidated development and assessment record |
 | `docs/credits.md` | Asset sources, AI assistance and licenses |
 | `docs/tests/` | Automated check results |

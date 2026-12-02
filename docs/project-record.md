@@ -127,6 +127,10 @@ The App Edition's mode cards show short gameplay animations. Career previews equ
 
 After reviewing the animated previews, the team approved four static pixel-art covers. Career shows three work uniforms, Solo Classic shows the red-neckerchief mascot raising a spatula, and both multiplayer covers show two characters with distinct competitive and cooperative poses.
 
+### 2026-12-02 — Unified audio controls and Android test build
+
+The Web Version and App Edition now open one in-game speaker menu with independent background music and game sound effects controls. The App lobby groups the same settings under Sound Settings. The downloadable ZIP and updated Android test APK include the App changes. [Android release](https://github.com/sd5913/Hash-Brown-Catch/releases/tag/android-test-audio-controls)
+
 ## Feedback and open issues
 
 The initial entries were compiled on 2026-11-16 from supplied conversation screenshots. Later entries reflect additional feedback reported by the team. These are retrospective informal records, not controlled usability sessions. Private screenshots, names and chat handles of external contacts are omitted. Participant totals are not inferred from message counts; the same external contact may appear on multiple dates. Devices, browsers and exact build identifiers were not supplied.
