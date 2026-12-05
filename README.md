@@ -66,11 +66,23 @@ Move with mouse/touch, arrow keys or A/D. Press Space/P to pause, Esc to exit or
 
 ### <img src="docs/images/items/nav-web.svg" width="30" height="30" align="absmiddle" alt="" /> Web Version
 
+#### Support two ways of playing
+
+<img width="2564" height="1558" alt="image" src="https://github.com/user-attachments/assets/3b61d58e-af03-44d3-82b9-b8ef0adb17b4" />
+
+_Pick how you want to play — jump straight into the fun on the web, or download the app to play anytime_
+
 #### Web Homepage
 
 ![Web Version homepage showing the Blue Frog Bistro Career stage, game controls, and six-stage progression](docs/images/web-homepage.png)
 
 _The web homepage shows the Blue Frog Bistro stage alongside the six-kitchen Career ladder._
+
+#### Choose your preferred language
+
+<img width="1282" height="779" alt="image" src="https://github.com/user-attachments/assets/21f23c67-65a4-4411-8ed9-7375ab0c1651" />
+
+_English, Cantonese, Mandarin and Italian are supported_
 
 #### Same-Screen Versus
 
