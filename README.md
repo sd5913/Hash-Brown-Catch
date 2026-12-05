@@ -64,13 +64,13 @@ Move with mouse/touch, arrow keys or A/D. Press Space/P to pause, Esc to exit or
 
 ## Screenshots
 
-### <img src="docs/images/items/nav-web.svg" width="30" height="30" align="absmiddle" alt="" /> Web Version
-
 #### Support two ways of playing
 
 <img width="2564" height="1558" alt="image" src="https://github.com/user-attachments/assets/3b61d58e-af03-44d3-82b9-b8ef0adb17b4" />
 
 _Pick how you want to play — jump straight into the fun on the web, or download the app to play anytime_
+
+### <img src="docs/images/items/nav-web.svg" width="30" height="30" align="absmiddle" alt="" /> Web Version
 
 #### Web Homepage
 
